@@ -9,7 +9,7 @@ This repository holds the HagiCode GitHub organization profile, the public intro
 
 ## Maintenance
 
-This repository has no build, test or CI scripts. The profile is edited by hand.
+This repository has no build or test scripts. Its only workflow, `.gitea/workflows/sync-main.yml`, keeps GitHub's `main` in step with the NAS (fast-forward only). The profile is edited by hand.
 
 ## License
 

@@ -5,7 +5,7 @@ Inherits all behavior from `/AGENTS.md` at monorepo root.
 
 ## Project Context
 
-The `.github` submodule contains GitHub organization-wide configuration and public resources for the HagiCode organization. This submodule manages:
+This repository (`.github`) contains GitHub organization-wide configuration and public resources for the HagiCode organization. It manages:
 
 - GitHub organization profile
 - Repository templates
@@ -31,11 +31,11 @@ Profile screenshots are copied from `repos/docs` and `repos/site`; record any ne
 
 The Steam artwork in `profile/assets/steam/` is kept for reference only and is no longer referenced by the READMEs (see `asset-map.md`).
 
-The repository currently has no workflows, `package.json` or scripts: the scheduled blog RSS / version-badge sync was removed, so profile content (including badges and blog links) is maintained by hand. `node_modules/` is gitignored leftover, not a dependency to rely on.
+The repository has no `package.json` or scripts. Its only workflow is `.gitea/workflows/sync-main.yml`, which fast-forwards GitHub's `main` to the NAS `main` (never force). The scheduled blog RSS / version-badge sync was removed, so profile content (including badges and blog links) is maintained by hand. `node_modules/` is gitignored leftover, not a dependency to rely on.
 
 ## Agent Behavior
 
-When working in the .github submodule:
+When working in this repository:
 
 1. **Organization-level**: Changes affect the entire HagiCode organization
 
@@ -50,6 +50,10 @@ When working in the .github submodule:
 - Keep configurations simple and clear
 - Document non-obvious settings
 - Test workflow changes carefully
+
+## Git workflow
+
+`local-hub-source`: `origin` is the NAS hub, `github` is the public host. Commit on `main` and run `git push origin main`; `.gitea/workflows/sync-main.yml` relays `main` to GitHub. Do not push to the `github` remote and do not force-push.
 
 ## Disabled Capabilities
 
