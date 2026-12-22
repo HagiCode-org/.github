@@ -1,7 +1,5 @@
 <div align="center">
 
-# HagiCode
-
 <p>
   <a href="./README.md">English</a> ·
   <a href="./README.zh-CN.md">简体中文</a> ·
@@ -15,144 +13,121 @@
   <a href="./README.ru-RU.md">Русский</a>
 </p>
 
-<p><strong>HagiCode는 AI가 코드를 수정하는 동안 맥락을 잃지 않게 합니다. 먼저 저장소를 이해하고, 범위를 정한 뒤, 검토할 수 있는 기록을 남기며 실행합니다.</strong></p>
-
-<p>프로젝트 개발을 위한 AI 워크벤치입니다. 이미 쓰고 있는 Agent CLI와 모델을 그대로 연결하므로 에디터를 바꿀 필요가 없습니다.</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flow-ko-KR-dark.svg" />
-  <img src="./assets/hero-flow-ko-KR-light.svg" alt="HagiCode는 사용 중인 Agent CLI(Claude Code, Codex, GitHub Copilot, OpenCode 등)를 4단계 워크벤치에 연결합니다. 이해, 범위 설정, 실행, 검토." width="740" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-a001-ko-KR-dark.svg" />
+  <img src="./assets/sheet-a001-ko-KR-light.svg" alt="여러 Agent를 동시에 보내고, 당신은 지휘와 검수만 합니다. HagiCode 워크플로: 여러 작업을 동시에 보내고, Command View에서 여러 Agent CLI를 병렬로 추적하고, 내가 답해야 하는 질문에만 답한 뒤, Super Commit으로 검수하고 커밋합니다." width="740" />
 </picture>
 
-<p>
-  <a href="https://docs.hagicode.com/ko-KR/installation/"><strong>설치 가이드</strong></a>
-  ·
-  <a href="https://docs.hagicode.com/ko-KR/product-overview/">제품 개요</a>
-  ·
-  <a href="https://hagicode.com/">공식 웹사이트</a>
-  ·
-  <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
-  ·
-  <a href="https://docs.hagicode.com/ko-KR/blog/">블로그</a>
-</p>
+<p><strong>채팅은 스레드 하나입니다. HagiCode는 그 위의 계층입니다. 여러 세션을 보내고, Command View에서 지켜보고, 내가 필요한 질문에만 답한 뒤, Super Commit으로 검수하고 커밋합니다.</strong></p>
 
-<img src="./assets/workspace-overview.png" alt="세션 보드, 빠른 작업, 저장소 상태를 보여 주는 HagiCode 워크스페이스." width="100%" />
-
-</div>
-
----
-
-## 한눈에 보기
-
-- **주요 Agent CLI**를 하나의 워크벤치에서 사용합니다. Claude Code, Codex, GitHub Copilot, OpenCode 등을 지원하며, 전체 목록은 [지원 범위](https://docs.hagicode.com/ko-KR/related-software-installation/ai-agent-cli/)에서 확인하세요.
-- **Windows, macOS, Linux**를 지원하며, 데스크톱 앱이나 자체 호스팅 컨테이너로 사용할 수 있습니다.
-- **핵심 기능은 무료입니다.** Desktop, Container, Microsoft Store는 받는 방법이 세 가지일 뿐, 유료 요금제가 세 가지가 아닙니다.
-- **기본은 읽기 전용입니다.** 일반 세션은 코드를 읽기만 하며, 변경이 필요할 때 편집 모드로 전환합니다.
-
-## 시작하기
+<p>프로젝트 개발을 위한 AI 워크벤치입니다. 이미 쓰는 Agent CLI와 모델을 그대로 연결하고, 여러 세션을 병렬로 실행하며, 판단이 필요한 세션에만 답하면 됩니다.</p>
 
 **1. 실행 환경을 고르세요.**
 
-| 사용 환경 | 선택 | 호스트에 필요한 것 | |
-| --- | --- | --- | --- |
-| Windows | **Microsoft Store** | Node.js 24+ 및 Git | [받기](https://apps.microsoft.com/detail/9N3PM0N3SVDW) |
-| macOS, Linux 또는 스토어를 쓸 수 없는 Windows | **Desktop** | Node.js 24+ 및 Git | [다운로드](https://hagicode.com/desktop/) |
-| 서버, NAS 또는 팀 | **Container** (Docker Compose) | Docker. Node.js와 Git은 필요 없음 | [배포](https://hagicode.com/container/) |
+<p>
+<a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-ko-KR-dark.svg" />  <img src="./assets/install-store-ko-KR-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · 받기" width="260" /></picture></a>
+<a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-ko-KR-dark.svg" />  <img src="./assets/install-desktop-ko-KR-light.svg" alt="Desktop · Windows · macOS · Linux · Node.js 24+ · Git · 다운로드" width="260" /></picture></a>
+<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-ko-KR-dark.svg" />  <img src="./assets/install-container-ko-KR-light.svg" alt="Container · Docker Compose · Docker만 필요 · 배포" width="260" /></picture></a>
+</p>
+
+<p>
+  <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
+  ·
+  <a href="https://hagicode.com/desktop/">Desktop</a>
+  ·
+  <a href="https://hagicode.com/container/">Container</a>
+</p>
+
+</div>
 
 자세한 절차는 [설치 가이드](https://docs.hagicode.com/ko-KR/installation/)를 참고하세요.
 
 **2. 설정.** [첫 실행 마법사](https://docs.hagicode.com/ko-KR/quick-start/wizard-setup/)를 마치고 프로젝트를 하나 이상 만드세요.
 
-**3. 세션 시작.** 먼저 읽기 전용 [일반 세션](https://docs.hagicode.com/ko-KR/quick-start/conversation-session/)으로 프로젝트를 파악하세요. 코드를 수정할 준비가 되면 편집 모드로 전환하거나 [제안 세션](https://docs.hagicode.com/ko-KR/quick-start/proposal-session/)을 시작하세요.
+**3. 세션 보내기.** 작업마다 [세션](https://docs.hagicode.com/ko-KR/quick-start/conversation-session/)을 하나씩 만들고 여러 개를 동시에 시작하세요. Command View에서 실행 중인 세션과 답변이 필요한 세션을 구분해 보여 줍니다. 작은 작업은 Agent에게 바로 맡기고, [제안 세션](https://docs.hagicode.com/ko-KR/quick-start/proposal-session/)은 큰 변경이나 여러 저장소에 걸친 변경을 위한 선택적 검토 단계로 씁니다.
 
-## 개발 작업이 흘러가는 방식
+- **주요 Agent CLI**를 하나의 워크벤치에서 사용합니다. Claude Code, Codex, GitHub Copilot, OpenCode 등을 지원하며, 전체 목록은 [지원 범위](https://docs.hagicode.com/ko-KR/related-software-installation/ai-agent-cli/)에서 확인하세요.
+- **Windows, macOS, Linux**를 지원하며, 데스크톱 앱이나 자체 호스팅 컨테이너로 사용할 수 있습니다.
+- **핵심 기능은 무료입니다.** Desktop, Container, Microsoft Store는 받는 방법이 세 가지일 뿐, 유료 요금제가 세 가지가 아닙니다.
+- **병렬 세션.** Agent CLI 하나로든 여러 개로든 세션을 나란히 실행하고, 질문하는 세션에만 답합니다.
 
-1. **먼저 이해합니다.** 읽기 전용 일반 세션에서 기존 코드를 분석합니다.
-2. **범위를 정합니다.** 복잡한 변경은 제안 세션에서 프로젝트와 저장소를 고르고, 편집하기 전에 목표, 작업, 검증 방법을 합의합니다.
-3. **실행합니다.** 편집 모드로 전환해 합의한 목표, 작업, 검증 방법에 따라 진행합니다.
-4. **검토하고 맥락을 남깁니다.** 워크벤치에서 세션과 실행 상태를 확인하고, AI Compose Commit으로 커밋을 정리합니다. 제안과 커밋 기록은 나중에도 볼 수 있고, 여러 저장소에 걸친 변경은 MonoSpecs가 조율합니다.
+## 도면 목록
 
-<p align="center">
-  <img src="./assets/create-proposal.png" alt="새 제안 서랍: 프로젝트를 고르고, 저장소를 참조용 또는 편집 가능으로 표시하고, 합쳐진 요청을 미리 봅니다." width="100%" />
-  <img src="./assets/proposal-workflow.png" alt="제안 세션에서 실행 완료까지 워크플로 단계가 모두 체크되고 작업 목록이 완료된 모습입니다." width="100%" />
-</p>
+- [A-100 · 상세도](#a-100--상세도)
+- [A-200 · 병렬 세션이 진행되는 방식](#a-200--병렬-세션이-진행되는-방식)
+- [A-300 · 통합 구성 요소](#a-300--통합-구성-요소)
+- [A-310 · npm 패키지](#a-310--npm-패키지)
+- [A-320 · 주요 프로젝트](#a-320--주요-프로젝트)
+- [A-900 · 개정 및 지원](#a-900--개정-및-지원)
 
-매번 제안이 필요한 것은 아닙니다. 코드에 대해 간단히 확인하고 싶다면 일반 세션으로 시작하세요.
+## A-100 · 상세도
 
-## 왜 HagiCode인가
-
-- **제안 기반 AI 코딩**: `OpenSpec`이 범위, 작업, 영향 분석, 검증, 실행을 하나로 이어, 복잡한 작업이 무작정 고치는 일로 변하지 않게 합니다.
-- **Agent CLI와 모델을 직접 선택**: CLI와 모델을 따로 고를 수 있어, 특정 기본 조합에 묶이지 않습니다.
-- **완전한 개발 워크스페이스**: 여러 저장소의 범위는 `MonoSpecs`, 확장은 `Skills`, 재사용 가능한 지식은 `Vault`, 마무리는 `AI Compose Commit`과 `code-server`로 같은 곳에서 끝낼 수 있습니다.
-- **실제 신호에 기반한 게임화 피드백**: 업적, 일일 리포트, 효율 배율, 토큰 처리량으로 오래 걸리는 AI 작업을 더 쉽게 파악할 수 있습니다. 워크벤치의 일부이며, 원하지 않으면 무시해도 됩니다.
-
-<p align="center">
-  <img src="./assets/skills-gallery.png" alt="검색하고 설치할 수 있는 스킬과 소스 필터가 있는 Skills 갤러리." width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/gamified-feedback.png" alt="일일 진행 상황, 장기 마일스톤, 게임화된 피드백을 보여 주는 업적 보기." width="100%" />
-</p>
-
-## 워크스페이스 살펴보기
-
-<p align="center">
-  <img src="./assets/art-repos-workbench.png" alt="일러스트: 여러 저장소 타일이 하나의 워크스페이스 창으로 모이는 모습." width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/tour-session-board.png" alt="제안 및 검토, 실행, 보관 열로 나뉜 세션 보드. 각 카드에 현재 상태가 표시됩니다." width="100%" />
-</p>
-
-세션은 단계에 따라 하나의 보드에 놓입니다. 카드에서 초안 작성됨, 실행 중, 답변 대기, 완료 중 어디에 있는지 바로 보입니다.
+각 상세도는 데모 프로젝트의 실제 스크린샷에서 잘라 낸 것으로, 데스크톱 화면에서는 거의 원래 크기로 보입니다. 작은 배치도가 그 부분이 전체 창의 어디인지 표시합니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/session-statuses-ko-KR-dark.svg" />
-  <img src="./assets/session-statuses-ko-KR-light.svg" alt="다이어그램: 세션은 초안 작성됨에서 실행 중으로 넘어간 뒤 실행 완료와 완료로 이어집니다. 실행 중과 답변 대기 사이를 오갈 수 있습니다." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-1-en-dark.png" />
+  <img src="./assets/detail-1-en-light.png" alt="Command View: 왼쪽에 Needs you 목록, 오른쪽에 답변을 기다리는 타일 두 개. 하나는 송장 반올림 규칙을, 하나는 설정 화면의 다크 모드를 묻습니다." width="100%" />
 </picture>
 
-<p align="center">
-  <img src="./assets/tour-conversation-session.png" alt="일반 세션: 코드에 대한 질문, 대화에 표시된 파일 읽기, 제안된 변경이 담긴 답변." width="100%" />
-</p>
-
-일반 세션은 코드에 관한 질문에 답합니다. 읽은 파일은 모두 대화 기록에 표시되므로 답변의 근거를 확인할 수 있습니다.
-
-<p align="center">
-  <img src="./assets/tour-monospecs-git.png" alt="프로젝트 세부 정보의 Git 탭: 저장소 세 개가 선택되어 있고 오른쪽 위에 Super Commit 작업이 있습니다." width="100%" />
-</p>
-
-한 프로젝트에서 여러 저장소를 선택하고 Git 탭에서 한 번에 Super Commit을 실행할 수 있습니다.
+**1 · Command View.** 세션마다 실시간 타일이 하나씩 있습니다. 실행 중인 세션은 계속 진행하고, 결정이 필요한 세션은 답변을 기다리며, 왼쪽 Needs you 목록이 그 세션들을 모아 줍니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/super-commit-ko-KR-dark.svg" />
-  <img src="./assets/super-commit-ko-KR-light.svg" alt="다이어그램: 선택한 저장소들이 하나의 Super Commit 작업을 거치고, 저장소마다 커밋됩니다." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-2-en-dark.png" />
+  <img src="./assets/detail-2-en-light.png" alt="프로젝트 매트릭스: billing-api와 orbit-mobile 행, Pending과 In Progress 열. 칸마다 세션과 상태가 표시됩니다." width="100%" />
 </picture>
 
-<p align="center">
-  <img src="./assets/tour-agents-workspace.png" alt="Agent 워크스페이스: Agent가 Claude Code와 Codex 아래에 그룹화되어 있고 각 모델이 표시됩니다." width="100%" />
-</p>
+**2 · 프로젝트 매트릭스.** 세션을 프로젝트와 상태별로 정리해, 어느 프로젝트가 나를 기다리는지 한눈에 보입니다.
 
-Agent는 Agent CLI별로 묶이며, 각 Agent가 사용하는 모델이 표시됩니다.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-3-en-dark.png" />
+  <img src="./assets/detail-3-en-light.png" alt="프로젝트 상세의 Git 탭: Orbit Web 저장소와 Super Commit 버튼, 변경 유형별로 묶인 변경 파일 여섯 개." width="100%" />
+</picture>
 
-<p align="center">
-  <img src="./assets/tour-vault-browser.png" alt="Vault 브라우저: 왼쪽에 등록된 Vault, 오른쪽에 폴더 트리와 Markdown 노트." width="100%" />
-</p>
+**3 · Super Commit.** 현재 변경을 읽어 Conventional Commits로 묶고, 각각 올바른 저장소에 커밋합니다.
 
-Vault는 참조 저장소와 노트를 함께 보관하며, 워크스페이스에서 바로 파일을 살펴볼 수 있습니다.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-4-en-dark.png" />
+  <img src="./assets/detail-4-en-light.png" alt="Cadence 보드: Nightly dependency check, Weekday code sweep, Use leftover quota 같은 트리거가 실행할 HagiTask와 선으로 연결되어 있습니다." width="100%" />
+</picture>
 
-<p align="center">
-  <img src="./assets/art-agent-hub.png" alt="일러스트: 빛나는 허브 주위를 도는 기하학 배지들." width="100%" />
-</p>
+**4 · Cadence.** 트리거가 일정에 맞춰, 또는 할당량이 비면 HagiTask를 실행합니다. 지켜볼 필요가 없습니다.
 
-## 통합 구성 요소
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-5-en-dark.png" />
+  <img src="./assets/detail-5-en-light.png" alt="Backlog 보드: To do와 In progress 열에 스토리, 작업, 버그와 담당자, 마감일이 있고, 두 항목이 막혀 있습니다." width="100%" />
+</picture>
+
+**5 · Backlog.** 스토리, 작업, 버그를 쌓아 두면 Agent가 가져갑니다. 아침에는 Command View가 끝난 것과 내가 필요한 것을 보여 줍니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-6-en-dark.png" />
+  <img src="./assets/detail-6-en-light.png" alt="Agents 워크스페이스: Agent가 OpenCode, Claude Code, Codex별로 묶여 있고, 각각 사용하는 모델이 표시됩니다." width="100%" />
+</picture>
+
+**6 · Agent.** 이미 쓰는 Agent CLI를 그대로 가져오세요. Agent는 Agent CLI별로 묶이고 각자 모델을 가지며, 여러 개를 나란히 실행할 수 있습니다.
+
+## A-200 · 병렬 세션이 진행되는 방식
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-a200-ko-KR-dark.svg" />
+  <img src="./assets/sheet-a200-ko-KR-light.svg" alt="도면 A-200은 어느 오후를 따라갑니다. 수정, 리뷰, 문서 작업을 함께 보냅니다. Command View에는 세션 여섯 개가 있고 그중 두 개가 답변을 기다립니다. 시스템 테마를 따를지 수동 스위치를 추가할지 묻는 질문에 답하면 세션이 계속 진행됩니다. 작업이 완료되면 Super Commit이 web, api, docs 저장소마다 커밋을 하나씩 만듭니다." width="740" />
+</picture>
+
+1. **작업 보내기.** 작업마다 세션을 하나씩 만듭니다. 여러 세션이 함께 시작하고, 각자 고른 Agent CLI와 모델로 실행됩니다.
+2. **한눈에 보기.** Command View는 모든 세션을 실시간 타일로 보여 주고, 프로젝트 매트릭스는 프로젝트와 상태별로 정리합니다.
+3. **질문에 답하기.** 내가 필요한 세션만 질문하고, 나머지는 계속 실행됩니다.
+4. **검수하고 커밋.** 결과를 검토한 뒤 Super Commit이 변경을 Conventional Commits로 묶어 올바른 저장소에 커밋하게 합니다. 제안 기록은 나중에도 볼 수 있습니다.
+
+작은 작업은 Agent에게 바로 맡깁니다. 제안은 큰 변경이나 여러 저장소에 걸친 변경을 위한 선택적 검토 단계입니다.
+
+## A-300 · 통합 구성 요소
 
 HagiCode가 기반으로 삼거나 연결하는 도구입니다. 대부분 선택 사항이며 필요할 때 켤 수 있습니다. 설정의 「통합」 탭에 Git, GitHub, TokenMonitor, Code Server가 모여 있습니다.
 
 | 영역 | 구성 요소 | HagiCode에서 하는 일 |
 | --- | --- | --- |
 | **에이전트와 모델** | [Agent CLI](https://docs.hagicode.com/ko-KR/related-software-installation/ai-agent-cli/) | Claude Code, Codex, GitHub Copilot, OpenCode 등을 워크벤치 안에서 실행합니다. |
-| **사양과 범위** | [OpenSpec](https://docs.hagicode.com/ko-KR/related-software-installation/openspec/intro-openspec/) | 범위, 작업, 검증, 실행을 하나로 잇는 제안 기반 워크플로입니다. |
-|  | [MonoSpecs](https://docs.hagicode.com/ko-KR/guides/monospecs/) | 여러 저장소 사이의 관계와 변경 범위를 관리합니다. |
+| **사양과 범위** | [MonoSpecs](https://docs.hagicode.com/ko-KR/guides/monospecs/) | 여러 저장소 사이의 관계와 변경 범위를 관리합니다. |
 | **코드와 버전 관리** | [Git](https://docs.hagicode.com/ko-KR/user-guide/settings/#git) | Git Profile로 AI 커밋의 작성자를 명확히 지정합니다. 활성 프로젝트의 상태 모니터링은 선택 사항입니다. |
 |  | [GitHub](https://docs.hagicode.com/ko-KR/user-guide/settings/#github) | 로컬 `gh` 세션을 재사용해 세션을 동기화하고 GitHub 데이터를 가져옵니다. 토큰은 메모리에만 보관됩니다. |
 |  | [code-server](https://docs.hagicode.com/ko-KR/user-guide/settings/#code-server) | 브라우저에서 편집하는 진입점으로, 워크벤치를 떠나지 않고 변경을 마무리할 수 있습니다. 설정 화면에서 구성과 상태를 읽기 전용으로 보여 줍니다. |
@@ -161,26 +136,7 @@ HagiCode가 기반으로 삼거나 연결하는 도구입니다. 대부분 선�
 | **입력과 피드백** | [TokenMonitor](https://docs.hagicode.com/ko-KR/user-guide/settings/#tokenmonitor) | TokenMonitor 데스크톱 앱이 집계한 오늘의 토큰 사용량과 비용을 상태 표시줄에 보여 줍니다. HostHub 주소와 시크릿을 입력하면 거의 실시간으로 갱신됩니다. |
 |  | [Doubao 음성 입력](https://docs.hagicode.com/ko-KR/guides/voice-recognition/doubao/) | Doubao(豆包) 음성 인식으로 제안, 댓글, 세션 메시지를 음성으로 입력합니다. |
 
-## 이런 분께 맞습니다
-
-- **잘 맞는 경우**: 여러 저장소를 관리하며 복잡한 변경을 실행 전에 계획하고 싶은 개발자와 팀, 이미 Claude Code나 Codex 같은 Agent CLI를 쓰고 있고 하나의 워크벤치로 모으고 싶은 분.
-- **꼭 필요하지는 않습니다**: 에디터에서 몇 줄 자동 완성만 필요하다면 지금 쓰는 도구로 충분합니다.
-
-## 부가 콘텐츠
-
-Plus와 DLC의 자세한 내용은 문서 사이트에 있습니다. Steam 메인 애플리케이션은 종료되었습니다. 자세한 내용은 [Steam 배포 상태 FAQ](https://docs.hagicode.com/faq/steam-distribution-status/)를 참고하세요.
-
-- [Hagicode Plus](https://docs.hagicode.com/bundles/hagicode-plus/) — 번들 및 업그레이드 안내
-- [Turbo Engine DLC](https://docs.hagicode.com/dlc/turbo-engine-dlc/) — 더 높은 제안 동시 실행 한도와 문서 테마, 사용자 지정 서명, 브랜딩, 아바타 (Microsoft Store, 1회 구매)
-
-## 주요 프로젝트
-
-- **[site](https://github.com/HagiCode-org/site)** - 공식 마케팅 사이트이자 공개 GitHub 랜딩 저장소
-- **[desktop](https://github.com/HagiCode-org/desktop)** - 로컬 우선 HagiCode 워크플로를 위한 데스크톱 클라이언트
-- **[container](https://github.com/HagiCode-org/container)** - 팀과 서버 환경을 위한 자체 호스팅 배포 방식
-- **[docs](https://github.com/HagiCode-org/docs)** - 제품 개요와 가이드의 기준이 되는 문서 사이트
-
-## npm 패키지
+## A-310 · npm 패키지
 
 | 패키지 | 용도 | npm |
 | --- | --- | --- |
@@ -199,12 +155,27 @@ Plus와 DLC의 자세한 내용은 문서 사이트에 있습니다. Steam 메�
 | [`@hagicode/hagilight-docusaurus`](https://www.npmjs.com/package/@hagicode/hagilight-docusaurus) | HagiCode 사이트 기능용 Docusaurus 플러그인: 푸터, 분석, SEO, 사이트맵, RSS. | ![npm version](https://img.shields.io/npm/v/%40hagicode%2Fhagilight-docusaurus?logo=npm&color=cb3837&label=npm) |
 | [`@hagicode/hagilight-mermaid`](https://www.npmjs.com/package/@hagicode/hagilight-mermaid) | HagiCode 스타일의 프레임워크 독립 Mermaid 렌더링. Astro, Starlight, Docusaurus 사이트용. | ![npm version](https://img.shields.io/npm/v/%40hagicode%2Fhagilight-mermaid?logo=npm&color=cb3837&label=npm) |
 
-## 지원
+## A-320 · 주요 프로젝트
 
+| 저장소 | 설명 |
+| --- | --- |
+| [site](https://github.com/HagiCode-org/site) | 공식 마케팅 사이트이자 공개 GitHub 랜딩 저장소 |
+| [desktop](https://github.com/HagiCode-org/desktop) | 로컬 우선 HagiCode 워크플로를 위한 데스크톱 클라이언트 |
+| [container](https://github.com/HagiCode-org/container) | 팀과 서버 환경을 위한 자체 호스팅 배포 방식 |
+| [docs](https://github.com/HagiCode-org/docs) | 제품 개요와 가이드의 기준이 되는 문서 사이트 |
+
+## A-900 · 개정 및 지원
+
+현재 버전: Desktop Stable v0.1.91, 도면 발행 2026-12-21
+
+- [공식 웹사이트](https://hagicode.com/)
+- [제품 개요](https://docs.hagicode.com/ko-KR/product-overview/)
 - [문서](https://docs.hagicode.com/ko-KR/)
 - [블로그](https://docs.hagicode.com/ko-KR/blog/)
 - [GitHub 조직](https://github.com/HagiCode-org)
 - [이슈](https://github.com/HagiCode-org/site/issues)
 - [AI 대체율 계산기](https://cost.hagicode.com)
 
-제품 전체 이야기가 더 궁금하신가요? [hagicode.com](https://hagicode.com/)에서 워크플로에 맞는 경로를 선택해 보세요.
+**부가 콘텐츠**: Plus와 DLC의 자세한 내용은 문서 사이트에 있습니다. Steam 메인 애플리케이션은 종료되었습니다. 자세한 내용은 [Steam 배포 상태 FAQ](https://docs.hagicode.com/faq/steam-distribution-status/)를 참고하세요. [Hagicode Plus](https://docs.hagicode.com/bundles/hagicode-plus/) · [Turbo Engine DLC](https://docs.hagicode.com/dlc/turbo-engine-dlc/)
+
+**여러 에이전트를 동시에 돌려볼 준비가 되셨나요?** HagiCode를 설치하고, 쓰던 Agent CLI를 그대로 연결해 첫 세션을 보내세요: [hagicode.com](https://hagicode.com/)

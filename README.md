@@ -5,11 +5,21 @@ This repository holds the HagiCode GitHub organization profile, the public intro
 ## Layout
 
 - `profile/`: the organization profile. `README.md` is the English version, with one `README.<locale>.md` per language (10 in total).
-- `profile/assets/`: images and hero-flow SVGs for the profile; `asset-map.md` records where each asset came from.
+- `profile/assets/`: the generated drawing sheets and screenshot details, and the screenshots they are cut from; `asset-map.md` records where each asset came from.
+- `scripts/`: `build-sheets.py` generates the profile sheets (SVG) and details (PNG); `sheet_strings.py` holds their per-locale text; `fonts/` holds the lettering font and its license note.
+- `PRODUCT.md` and `DESIGN.md`: what the profile says and how it looks.
 
 ## Maintenance
 
-This repository has no build or test scripts. Its only workflow, `.gitea/workflows/sync-main.yml`, keeps GitHub's `main` in step with the NAS (fast-forward only). The profile is edited by hand.
+The profile text (`profile/README*.md`) is edited by hand. The images are generated:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
+.venv/bin/python scripts/build-sheets.py                 # all locales, SVG and PNG
+.venv/bin/python scripts/build-sheets.py --only svg --locale de-DE
+```
+
+CJK lettering needs Noto Sans CJK installed (found with `fc-match`, or set `NOTO_CJK` to the `.ttc` path). The only workflow, `.gitea/workflows/sync-main.yml`, keeps GitHub's `main` in step with the NAS (fast-forward only).
 
 ## License
 

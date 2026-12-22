@@ -1,7 +1,5 @@
 <div align="center">
 
-# HagiCode
-
 <p>
   <a href="./README.md">English</a> ·
   <a href="./README.zh-CN.md">简体中文</a> ·
@@ -15,144 +13,121 @@
   <a href="./README.ru-RU.md">Русский</a>
 </p>
 
-<p><strong>HagiCode 让 AI 改代码时不丢上下文：先读懂仓库，再划清范围，最后可追踪地执行。</strong></p>
-
-<p>面向项目开发的 AI 工作台。它接入你已有的 Agent CLI 和模型，不需要换编辑器。</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flow-zh-CN-dark.svg" />
-  <img src="./assets/hero-flow-zh-CN-light.svg" alt="HagiCode 把你已有的 Agent CLI（Claude Code、Codex、GitHub Copilot、OpenCode 等）接入四阶段工作台：先理解、再定范围、后执行、可回看。" width="740" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-a001-zh-CN-dark.svg" />
+  <img src="./assets/sheet-a001-zh-CN-light.svg" alt="同时派出多个 Agent，你只负责指挥和验收。HagiCode 工作流：同时派出多个任务，在指挥视图里并行跟踪多个 Agent CLI，只回答需要你回答的提问，最后用超级提交（Super Commit）验收并提交。" width="740" />
 </picture>
 
-<p>
-  <a href="https://docs.hagicode.com/installation/"><strong>安装指南</strong></a>
-  ·
-  <a href="https://docs.hagicode.com/product-overview/">产品概览</a>
-  ·
-  <a href="https://hagicode.com/">官网</a>
-  ·
-  <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
-  ·
-  <a href="https://docs.hagicode.com/blog/">博客</a>
-</p>
+<p><strong>聊天只有一条线程。HagiCode 是它之上的一层：派出多个会话，在指挥视图里查看，只回答需要你的问题，再用超级提交（Super Commit）验收并提交。</strong></p>
 
-<img src="./assets/workspace-overview.png" alt="HagiCode 工作台，展示会话看板、快捷操作与仓库状态。" width="100%" />
-
-</div>
-
----
-
-## 一眼看懂
-
-- **主流 Agent CLI**，同一个工作台，如 Claude Code、Codex、GitHub Copilot、OpenCode 等，完整列表见[支持范围](https://docs.hagicode.com/related-software-installation/ai-agent-cli/)。
-- **Windows、macOS、Linux 均可使用**，可选桌面版或自托管容器。
-- **基础功能免费。** Desktop、Container、Microsoft Store 是三种获取方式，不是三档付费版本。
-- **默认只读。** 普通会话只分析代码，需要修改时再切换到编辑模式。
-
-## 开始使用
+<p>面向项目开发的 AI 工作台：沿用你已有的 Agent CLI 和模型，多个会话并行运行，只回答真正需要你的那几个。</p>
 
 **1. 选择运行方式。**
 
-| 你的环境 | 选择 | 本机需要 | |
-| --- | --- | --- | --- |
-| Windows | **Microsoft Store** | Node.js 24+ 和 Git | [前往获取](https://apps.microsoft.com/detail/9N3PM0N3SVDW) |
-| macOS、Linux，或无法使用商店的 Windows | **Desktop 桌面版** | Node.js 24+ 和 Git | [下载](https://hagicode.com/desktop/) |
-| 服务器、NAS 或团队 | **Container 容器版**（Docker Compose） | Docker，无需 Node.js 和 Git | [部署](https://hagicode.com/container/) |
+<p>
+<a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-zh-CN-dark.svg" />  <img src="./assets/install-store-zh-CN-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · 前往获取" width="260" /></picture></a>
+<a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-zh-CN-dark.svg" />  <img src="./assets/install-desktop-zh-CN-light.svg" alt="桌面版 · Windows · macOS · Linux · Node.js 24+ · Git · 下载" width="260" /></picture></a>
+<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-zh-CN-dark.svg" />  <img src="./assets/install-container-zh-CN-light.svg" alt="容器版 · Docker Compose · 只需 Docker · 部署" width="260" /></picture></a>
+</p>
+
+<p>
+  <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
+  ·
+  <a href="https://hagicode.com/desktop/">桌面版</a>
+  ·
+  <a href="https://hagicode.com/container/">容器版</a>
+</p>
+
+</div>
 
 详细步骤见[安装指南](https://docs.hagicode.com/installation/)。
 
 **2. 初始化。** 完成[首次启动向导](https://docs.hagicode.com/quick-start/wizard-setup/)，并创建至少一个项目。
 
-**3. 开始会话。** 先用只读的[普通会话](https://docs.hagicode.com/quick-start/conversation-session/)理解项目；准备好修改代码时，再切换到编辑模式，或开启[提案会话](https://docs.hagicode.com/quick-start/proposal-session/)。
+**3. 派出会话。** 每个任务开一个[会话](https://docs.hagicode.com/quick-start/conversation-session/)，可以同时开好几个；指挥视图会标出哪些在运行、哪些需要你。小任务直接交给 Agent；[提案会话](https://docs.hagicode.com/quick-start/proposal-session/)只是大型或跨仓库改动时可选的把关环节。
 
-## 一次开发任务怎么走
+- **主流 Agent CLI**，同一个工作台，如 Claude Code、Codex、GitHub Copilot、OpenCode 等，完整列表见[支持范围](https://docs.hagicode.com/related-software-installation/ai-agent-cli/)。
+- **Windows、macOS、Linux 均可使用**，可选桌面版或自托管容器。
+- **基础功能免费。** Desktop、Container、Microsoft Store 是三种获取方式，不是三档付费版本。
+- **会话并行。** 多个会话并排运行，可以都用同一个 Agent CLI，也可以混用几个，只回答主动提问的那些。
 
-1. **先理解**：在只读的普通会话中分析现有代码。
-2. **再定范围**：复杂变更在提案会话中选择项目和仓库，先对齐目标、任务与验证方式，再动手修改。
-3. **后执行**：切换到编辑模式，按已对齐的目标、任务与验证方式推进。
-4. **回看并留下上下文**：在工作台检查会话与执行状态，用 AI Compose Commit 整理提交；提案与提交记录可供回顾，跨仓库协作交给 MonoSpecs 管理。
+## 图纸目录
 
-<p align="center">
-  <img src="./assets/create-proposal.png" alt="新建提案抽屉：选择项目，把仓库标为参考或可编辑，并预览合并后的需求。" width="100%" />
-  <img src="./assets/proposal-workflow.png" alt="提案会话，工作流各阶段已逐项完成直至执行完成，任务列表全部完成。" width="100%" />
-</p>
+- [A-100 · 局部详图](#a-100--局部详图)
+- [A-200 · 多个会话如何并行](#a-200--多个会话如何并行)
+- [A-300 · 集成组件](#a-300--集成组件)
+- [A-310 · npm 包](#a-310--npm-包)
+- [A-320 · 精选项目](#a-320--精选项目)
+- [A-900 · 版本与支持](#a-900--版本与支持)
 
-不必每次都走提案流程：只想了解代码或处理简单问题时，从普通会话开始即可。
+## A-100 · 局部详图
 
-## 为什么选择 HagiCode
-
-- **提案驱动的 AI 编码**：`OpenSpec` 把范围、任务、影响分析、验证与执行连成一条链路，而不是让复杂工作退化成盲改。
-- **自带 Agent CLI 与模型**：CLI 与模型分开选择，不必绑定在某一套默认组合上。
-- **完整的开发工作区**：`MonoSpecs` 管理多仓范围，`Skills` 提供可安装的扩展，`Vault` 沉淀可复用知识，`AI Compose Commit` 与 `code-server` 让收尾也在同一处完成。
-- **带有真实信号的游戏化反馈**：成就、日报、效率倍率与 token 吞吐量，让长期 AI 协作更容易读懂。这是工作台体验的一部分，不想用可以忽略。
-
-<p align="center">
-  <img src="./assets/skills-gallery.png" alt="Skills 画廊，展示可搜索、可安装的技能与来源筛选。" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/gamified-feedback.png" alt="成就视图，展示每日进度、长期里程碑和游戏化反馈界面。" width="100%" />
-</p>
-
-## 工作台一览
-
-<p align="center">
-  <img src="./assets/art-repos-workbench.png" alt="插图：多个仓库图块汇入同一个工作台窗口。" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/tour-session-board.png" alt="会话看板，按提案与审阅、执行、归档分列，每张卡片显示当前状态。" width="100%" />
-</p>
-
-会话按阶段排在同一块看板上，卡片直接显示所处状态：已起草、执行中、等待回复或已完成。
+每张详图都截自演示项目的真实截图，在桌面屏幕上接近原尺寸显示；小图标出了它在整个窗口中的位置。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/session-statuses-zh-CN-dark.svg" />
-  <img src="./assets/session-statuses-zh-CN-light.svg" alt="示意图：会话依次从已起草进入执行中，再到执行完成和已完成；执行中与等待回复之间可以往返。" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-1-zh-dark.png" />
+  <img src="./assets/detail-1-zh-light.png" alt="指挥视图：左侧是“需要你处理”列表，右侧两块磁贴在等待回复，一块问发票该用哪条舍入规则，一块问设置页的深色模式。" width="100%" />
 </picture>
 
-<p align="center">
-  <img src="./assets/tour-conversation-session.png" alt="普通会话：提问代码问题，对话中显示读取的文件，并给出建议的修改。" width="100%" />
-</p>
-
-普通会话用来回答代码相关的问题。它读过的每个文件都会出现在对话记录中，便于核对答案的来源。
-
-<p align="center">
-  <img src="./assets/tour-monospecs-git.png" alt="项目详情的 Git 标签页：已选中三个仓库，右上角是超级提交操作。" width="100%" />
-</p>
-
-在同一个项目中勾选多个仓库，然后在 Git 标签页里对它们统一执行超级提交。
+**1 · 指挥视图。** 每个会话是一块实时磁贴。在跑的继续跑，需要你拿主意的停下来等你回复，左侧的“需要你处理”列表把它们集中在一起。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/super-commit-zh-CN-dark.svg" />
-  <img src="./assets/super-commit-zh-CN-light.svg" alt="示意图：选中的仓库经过一次超级提交操作，每个仓库各自提交。" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-2-zh-dark.png" />
+  <img src="./assets/detail-2-zh-light.png" alt="项目矩阵：billing-api 与 orbit-mobile 两行，待处理与进行中两列，每格列出会话及其状态。" width="100%" />
 </picture>
 
-<p align="center">
-  <img src="./assets/tour-agents-workspace.png" alt="Agent 工作区，Agent 按 Claude Code 和 Codex 分组，每个 Agent 显示其模型。" width="100%" />
-</p>
+**2 · 项目矩阵。** 按项目和状态排列会话，一眼看出哪个项目在等你。
 
-Agent 按所属 Agent CLI 分组，每个 Agent 都会显示它使用的模型。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-3-zh-dark.png" />
+  <img src="./assets/detail-3-zh-light.png" alt="项目详情的 Git 标签页：Orbit Web 仓库，右上是超级提交按钮，下方六个变更文件按变更类型分组。" width="100%" />
+</picture>
 
-<p align="center">
-  <img src="./assets/tour-vault-browser.png" alt="Vault 浏览器，左侧为已注册的 Vault，右侧为文件夹树与 Markdown 笔记。" width="100%" />
-</p>
+**3 · 超级提交。** 读取当前改动，按 Conventional Commits 分组，并提交到各自正确的仓库。
 
-Vault 把参考仓库和笔记放在一起，你可以直接在工作台里浏览其中的文件。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-4-zh-dark.png" />
+  <img src="./assets/detail-4-zh-light.png" alt="节律看板：夜间依赖检查、工作日代码巡检、用掉剩余额度等触发器，连线到它们启动的 HagiTask。" width="100%" />
+</picture>
 
-<p align="center">
-  <img src="./assets/art-agent-hub.png" alt="插图：几何徽章环绕一个发光的中心节点。" width="100%" />
-</p>
+**4 · 节律。** 触发器按你的时间表或在额度空出来时启动 HagiTask，无需有人盯着。
 
-## 集成组件
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-5-zh-dark.png" />
+  <img src="./assets/detail-5-zh-light.png" alt="Backlog 看板：待办与进行中两列，列出故事、任务和缺陷及其负责人、截止日期，其中两项受阻。" width="100%" />
+</picture>
+
+**5 · Backlog。** 把故事、任务和缺陷排进队列，交给 Agent 去领。第二天早上，指挥视图告诉你哪些完成了、哪些需要你。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-6-zh-dark.png" />
+  <img src="./assets/detail-6-zh-light.png" alt="Agents 工作区：Agent 按 OpenCode、Claude Code、Codex 分组，每个都标出所用模型。" width="100%" />
+</picture>
+
+**6 · Agent。** 沿用你已有的 Agent CLI。Agent 按 Agent CLI 分组，各自配有模型，可以多个并排运行。
+
+## A-200 · 多个会话如何并行
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-a200-zh-CN-dark.svg" />
+  <img src="./assets/sheet-a200-zh-CN-light.svg" alt="图纸 A-200 跟着一个下午走完全程：修复、评审、文档三项任务同时派出；指挥视图里有六个会话，其中两个需要你；回答一个问题（跟随系统主题，还是加一个手动开关）后，会话继续执行；工作完成后，超级提交为 web、api、docs 三个仓库各生成一次提交。" width="740" />
+</picture>
+
+1. **派出任务。** 每个任务一个会话，多个会话同时开工，各自使用你选的 Agent CLI 和模型。
+2. **一眼看全局。** 指挥视图把每个会话显示为一块实时磁贴，项目矩阵按项目和状态排列它们。
+3. **回答提问。** 只有需要你的会话才会提问，其余的继续运行。
+4. **验收并提交。** 检查结果，再让超级提交把改动按 Conventional Commits 分组，提交到正确的仓库。提案记录会保留下来，便于以后查阅。
+
+小任务直接交给 Agent。提案只是大型或跨仓库改动时可选的把关环节。
+
+## A-300 · 集成组件
 
 HagiCode 所依托或接入的工具。大多数是可选的，需要时再开启。设置里的“集成”标签页集中放了 Git、GitHub、TokenMonitor 和 Code Server。
 
 | 领域 | 组件 | 在 HagiCode 里做什么 |
 | --- | --- | --- |
 | **Agent 与模型** | [Agent CLI](https://docs.hagicode.com/zh-CN/related-software-installation/ai-agent-cli/) | Claude Code、Codex、GitHub Copilot、OpenCode 等直接在工作台里运行。 |
-| **规范与范围** | [OpenSpec](https://docs.hagicode.com/zh-CN/related-software-installation/openspec/intro-openspec/) | 提案驱动的工作流，把范围、任务、验证和执行连成一条链路。 |
-|  | [MonoSpecs](https://docs.hagicode.com/zh-CN/guides/monospecs/) | 管理多个仓库之间的关系与变更范围。 |
+| **规范与范围** | [MonoSpecs](https://docs.hagicode.com/zh-CN/guides/monospecs/) | 管理多个仓库之间的关系与变更范围。 |
 | **代码与版本控制** | [Git](https://docs.hagicode.com/zh-CN/user-guide/settings/#git) | Git Profile 为 AI 提交指定明确的作者；可选地监控活跃项目的 Git 状态。 |
 |  | [GitHub](https://docs.hagicode.com/zh-CN/user-guide/settings/#github) | 复用本机的 `gh` 登录会话来同步会话、导入 GitHub 数据；令牌只保留在内存中。 |
 |  | [code-server](https://docs.hagicode.com/zh-CN/user-guide/settings/#code-server) | 浏览器中的编辑入口，不离开工作台就能完成修改。设置页以只读方式显示它的配置和运行状态。 |
@@ -161,26 +136,7 @@ HagiCode 所依托或接入的工具。大多数是可选的，需要时再开�
 | **输入与反馈** | [TokenMonitor](https://docs.hagicode.com/zh-CN/user-guide/settings/#tokenmonitor) | 在状态栏显示 TokenMonitor 桌面应用统计的今日 token 用量和费用；填写 HostHub 地址和密钥可获得近实时更新。 |
 |  | [豆包语音输入](https://docs.hagicode.com/zh-CN/guides/voice-recognition/doubao/) | 通过豆包语音识别，用语音输入提案、批注和会话消息。 |
 
-## 适合谁
-
-- **适合**：同时维护多个仓库、希望复杂改动先规划再执行的开发者和团队；已经在用 Claude Code、Codex 等 Agent CLI，想把它们放进同一个工作台的人。
-- **不是必需品**：如果你只需要在编辑器里补全几行代码，现有工具已经够用。
-
-## 增强内容
-
-Plus 与 DLC 的详情在文档站。Steam 主应用已退役，详见 [Steam 分发状态](https://docs.hagicode.com/faq/steam-distribution-status/)。
-
-- [Hagicode Plus](https://docs.hagicode.com/bundles/hagicode-plus/) — 套装与升级指引
-- [Turbo Engine DLC](https://docs.hagicode.com/dlc/turbo-engine-dlc/) — 更高的提案并发上限，以及文档主题、自定义署名、品牌和头像（Microsoft Store 一次性购买）
-
-## 精选项目
-
-- **[site](https://github.com/HagiCode-org/site)** - 官方营销网站与公开 GitHub 落地仓库
-- **[desktop](https://github.com/HagiCode-org/desktop)** - 面向本地优先 HagiCode 工作流的桌面客户端
-- **[container](https://github.com/HagiCode-org/container)** - 面向团队与服务器环境的自托管部署方案
-- **[docs](https://github.com/HagiCode-org/docs)** - 提供规范产品概览与指南的文档站点
-
-## npm 包
+## A-310 · npm 包
 
 | 软件包 | 用途 | npm |
 | --- | --- | --- |
@@ -199,12 +155,27 @@ Plus 与 DLC 的详情在文档站。Steam 主应用已退役，详见 [Steam �
 | [`@hagicode/hagilight-docusaurus`](https://www.npmjs.com/package/@hagicode/hagilight-docusaurus) | HagiCode 站点功能的 Docusaurus 插件:页脚、统计、SEO、站点地图、RSS。 | ![npm version](https://img.shields.io/npm/v/%40hagicode%2Fhagilight-docusaurus?logo=npm&color=cb3837&label=npm) |
 | [`@hagicode/hagilight-mermaid`](https://www.npmjs.com/package/@hagicode/hagilight-mermaid) | 与框架无关的 Mermaid 渲染,带 HagiCode 风格,适用于 Astro、Starlight 与 Docusaurus 站点。 | ![npm version](https://img.shields.io/npm/v/%40hagicode%2Fhagilight-mermaid?logo=npm&color=cb3837&label=npm) |
 
-## 支持
+## A-320 · 精选项目
 
+| 仓库 | 说明 |
+| --- | --- |
+| [site](https://github.com/HagiCode-org/site) | 官方营销网站与公开 GitHub 落地仓库 |
+| [desktop](https://github.com/HagiCode-org/desktop) | 面向本地优先 HagiCode 工作流的桌面客户端 |
+| [container](https://github.com/HagiCode-org/container) | 面向团队与服务器环境的自托管部署方案 |
+| [docs](https://github.com/HagiCode-org/docs) | 提供规范产品概览与指南的文档站点 |
+
+## A-900 · 版本与支持
+
+当前版本：Desktop Stable v0.1.91，图纸签发于 2026-12-21。
+
+- [官网](https://hagicode.com/)
+- [产品概览](https://docs.hagicode.com/product-overview/)
 - [文档](https://docs.hagicode.com/)
 - [博客](https://docs.hagicode.com/blog/)
 - [GitHub 组织](https://github.com/HagiCode-org)
 - [问题反馈](https://github.com/HagiCode-org/site/issues)
 - [AI 替代率计算器](https://cost.hagicode.com)
 
-准备好继续了解完整产品故事了吗？从 [hagicode.com](https://hagicode.com/) 开始，选择最适合你工作流的入口。
+**增强内容**：Plus 与 DLC 的详情在文档站。Steam 主应用已退役，详见 [Steam 分发状态](https://docs.hagicode.com/faq/steam-distribution-status/)。[Hagicode Plus](https://docs.hagicode.com/bundles/hagicode-plus/) · [Turbo Engine DLC](https://docs.hagicode.com/dlc/turbo-engine-dlc/)
+
+**准备好同时跑多个 Agent 了吗？** 安装 HagiCode，沿用你已有的 Agent CLI，派出第一批会话：[hagicode.com](https://hagicode.com/)。

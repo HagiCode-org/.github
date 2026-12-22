@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T02:12:19+00:00",
+  "title": "Design System: HagiCode GitHub Organization Profile",
+  "extensions": {
+    "colorMeta": {
+      "whiteprint-sheet": {
+        "role": "neutral",
+        "displayName": "Whiteprint Sheet",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5E5E5E",
+          "#7A7A7A",
+          "#969696",
+          "#B2B2B2",
+          "#D4D4D4",
+          "#F2F2F2"
+        ]
+      },
+      "whiteprint-line": {
+        "role": "primary",
+        "displayName": "Whiteprint Line",
+        "canonical": "#0060CC",
+        "tonalRamp": [
+          "#0F253D",
+          "#003E85",
+          "#0059BD",
+          "#0073F5",
+          "#2E90FF",
+          "#66AEFF",
+          "#A8D1FF",
+          "#EBF2FA"
+        ]
+      },
+      "whiteprint-fill": {
+        "role": "neutral",
+        "displayName": "Whiteprint Fill",
+        "canonical": "#0080FF",
+        "tonalRamp": [
+          "#0F263D",
+          "#004385",
+          "#005FBD",
+          "#007BF5",
+          "#2E97FF",
+          "#66B3FF",
+          "#A8D4FF",
+          "#EBF2FA"
+        ]
+      },
+      "whiteprint-faint": {
+        "role": "neutral",
+        "displayName": "Whiteprint Faint",
+        "canonical": "#8AA9D6",
+        "tonalRamp": [
+          "#1B2431",
+          "#223C62",
+          "#31568C",
+          "#4070B5",
+          "#648DC9",
+          "#8EACD7",
+          "#BFD0E9",
+          "#EFF2F6"
+        ]
+      },
+      "redline": {
+        "role": "secondary",
+        "displayName": "Redline",
+        "canonical": "#D7263D",
+        "tonalRamp": [
+          "#36161A",
+          "#711420",
+          "#A01C2D",
+          "#D0253B",
+          "#E04D60",
+          "#E87D8B",
+          "#F2B5BD",
+          "#F8EDEE"
+        ]
+      },
+      "cyanotype-ground": {
+        "role": "neutral",
+        "displayName": "Cyanotype Ground",
+        "canonical": "#0B2A4A",
+        "tonalRamp": [
+          "#152637",
+          "#114273",
+          "#185DA4",
+          "#2079D5",
+          "#4995E4",
+          "#7AB2EB",
+          "#B4D3F4",
+          "#EDF2F8"
+        ]
+      },
+      "cyanotype-line": {
+        "role": "primary",
+        "displayName": "Cyanotype Line",
+        "canonical": "#00D4FF",
+        "tonalRamp": [
+          "#0F353D",
+          "#006E85",
+          "#009DBD",
+          "#00CCF5",
+          "#2EDCFF",
+          "#66E5FF",
+          "#A8F0FF",
+          "#EBF7FA"
+        ]
+      },
+      "cyanotype-lettering": {
+        "role": "primary",
+        "displayName": "Cyanotype Lettering",
+        "canonical": "#EAF6FF",
+        "tonalRamp": [
+          "#0F2A3D",
+          "#004C85",
+          "#006CBD",
+          "#008CF5",
+          "#2EA5FF",
+          "#66BDFF",
+          "#A8DAFF",
+          "#EBF3FA"
+        ]
+      },
+      "cyanotype-faint": {
+        "role": "neutral",
+        "displayName": "Cyanotype Faint",
+        "canonical": "#3F7DA3",
+        "tonalRamp": [
+          "#1C2930",
+          "#254960",
+          "#356888",
+          "#4487B1",
+          "#68A2C5",
+          "#91BBD4",
+          "#C0D8E7",
+          "#EFF3F6"
+        ]
+      },
+      "redline-night": {
+        "role": "secondary",
+        "displayName": "Redline Night",
+        "canonical": "#FF5C6E",
+        "tonalRamp": [
+          "#3D0F14",
+          "#85000F",
+          "#BD0015",
+          "#F5001B",
+          "#FF2E45",
+          "#FF6677",
+          "#FFA8B2",
+          "#FAEBEC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "sheet-display": {
+        "displayName": "Sheet Display",
+        "purpose": "The word HagiCode on A-001 only."
+      },
+      "tab-title": {
+        "displayName": "Tab Title",
+        "purpose": "Install tab titles: Microsoft Store, Desktop, Container."
+      },
+      "stage": {
+        "displayName": "Stage",
+        "purpose": "Dispatch, Watch, Answer, Accept on the dimension string."
+      },
+      "sheet-heading": {
+        "displayName": "Sheet Heading",
+        "purpose": "The example line on A-200."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "The product line under HagiCode; the tab call to action."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Bay notes, chips, title-block cells, labels. The 22 px floor."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Stamp words."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "press",
+        "value": "scale 1.2 to 1, .45s cubic-bezier(.2,.9,.3,1) .5s both; none under prefers-reduced-motion",
+        "purpose": "The A-001 stamp presses onto the sheet once."
+      }
+    ],
+    "breakpoints": [],
+    "themes": [
+      {
+        "name": "whiteprint",
+        "media": "default"
+      },
+      {
+        "name": "cyanotype",
+        "media": "(prefers-color-scheme: dark)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Sheet",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "Double-framed drawing every sheet sits on, with its title block.",
+      "html": "<div class=\"ds-sheet\"><p class=\"ds-sheet-title\">HagiCode</p><p class=\"ds-sheet-sub\">An AI workbench for project development</p><div class=\"ds-tb\"><span>HagiCode-org</span><span>A-001</span></div></div>",
+      "css": ".ds-sheet{font-family:'Isonorm','osifont',ui-monospace,monospace;background:#FFFFFF;color:#0060CC;outline:1.2px solid #0060CC;outline-offset:-5px;border:2.6px solid #0060CC;box-shadow:inset 0 0 0 6px #FFFFFF;padding:28px 30px;max-width:740px;box-sizing:border-box} .ds-sheet-title{margin:0;font-size:64px;line-height:1;font-weight:600} .ds-sheet-sub{margin:10px 0 24px;font-size:26px} .ds-tb{display:flex;justify-content:flex-end} .ds-tb span{border:2px solid #0060CC;margin-left:-2px;padding:8px 12px;font-size:22px}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Labelled box for a CLI, repository or status; dashed when only read.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chip\">Claude Code</span><span class=\"ds-chip\">Codex</span><span class=\"ds-chip ds-chip-read\">web</span></div>",
+      "css": ".ds-chips{font-family:'Isonorm','osifont',ui-monospace,monospace;display:flex;gap:12px} .ds-chip{display:inline-flex;align-items:center;height:40px;padding:0 12px;border:2px solid #0060CC;background:rgba(0,128,255,.07);color:#0060CC;font-size:22px;box-sizing:border-box} .ds-chip-read{border-style:dashed}"
+    },
+    {
+      "name": "Stamp",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Red double-ruled rubber stamp; presses in once on A-001.",
+      "html": "<span class=\"ds-stamp\">ISSUED FOR USE</span>",
+      "css": ".ds-stamp{font-family:'Isonorm','osifont',ui-monospace,monospace;display:inline-block;color:#D7263D;border:3px solid #D7263D;outline:1.2px solid #D7263D;outline-offset:-7.5px;padding:13px 14px;font-size:26px;letter-spacing:.08em;transform:rotate(-5deg);animation:ds-press .45s cubic-bezier(.2,.9,.3,1) .5s both} @keyframes ds-press{from{transform:rotate(-5deg) scale(1.2)}to{transform:rotate(-5deg) scale(1)}} @media (prefers-reduced-motion:reduce){.ds-stamp{animation:none}}"
+    },
+    {
+      "name": "Title Block",
+      "kind": "custom",
+      "refersTo": "title-block",
+      "description": "Row of cells naming organisation, version, issue date and sheet number.",
+      "html": "<div class=\"ds-title-block\"><span>HagiCode-org</span><span>Desktop Stable v0.1.91</span><span>2026-12-21</span><span>A-001</span></div>",
+      "css": ".ds-title-block{font-family:'Isonorm','osifont',ui-monospace,monospace;display:inline-flex;height:44px;border:2px solid #0060CC;color:#0060CC;font-size:22px} .ds-title-block span{display:flex;align-items:center;padding:0 12px;border-left:1.2px solid #0060CC} .ds-title-block span:first-child{border-left:0}"
+    },
+    {
+      "name": "Install Tab",
+      "kind": "nav",
+      "refersTo": "install-tab",
+      "description": "Folder-tab drawing per install route; the whole picture is the link.",
+      "html": "<a class=\"ds-tab\" href=\"#\"><span class=\"ds-tab-ear\">Windows · macOS · Linux</span><span class=\"ds-tab-title\">Desktop</span><span class=\"ds-tab-req\">Node.js 24+ · Git</span><span class=\"ds-tab-cta\">Download →</span></a>",
+      "css": ".ds-tab{font-family:'Isonorm','osifont',ui-monospace,monospace;position:relative;display:flex;flex-direction:column;width:360px;height:184px;margin-top:36px;padding:20px;box-sizing:border-box;border:2.4px solid #0060CC;background:rgba(0,128,255,.07);color:#0060CC;text-decoration:none} .ds-tab-ear{position:absolute;top:-36px;left:-2.4px;height:36px;padding:6px 20px 0 12px;border:2.4px solid #0060CC;border-bottom:0;background:#FFFFFF;font-size:16px;box-sizing:border-box} .ds-tab-title{font-size:38px;font-weight:600} .ds-tab-req{font-size:24px;margin-top:8px} .ds-tab-cta{font-size:26px;margin-top:auto;text-decoration:underline} .ds-tab:hover .ds-tab-cta,.ds-tab:focus-visible .ds-tab-cta{text-decoration-thickness:3px} .ds-tab:focus-visible{outline:2px solid #0060CC;outline-offset:4px} .ds-tab:active{background:rgba(0,128,255,.14)}"
+    },
+    {
+      "name": "Detail Plate",
+      "kind": "card",
+      "refersTo": "detail-plate",
+      "description": "Key plan with numbered bubble over an enlarged crop of a real screenshot.",
+      "html": "<div class=\"ds-detail\"><div class=\"ds-keyplan\"><span class=\"ds-crop\"></span><span class=\"ds-bubble\">1</span></div><div class=\"ds-crop-view\">enlarged crop</div></div>",
+      "css": ".ds-detail{font-family:'Isonorm','osifont',ui-monospace,monospace;background:#FFFFFF;color:#0060CC;max-width:600px;padding:20px;border:2px solid #0060CC} .ds-keyplan{position:relative;width:160px;height:90px;border:2px solid #0060CC} .ds-crop{position:absolute;left:30px;top:15px;width:80px;height:50px;border:2px solid #0060CC;background:rgba(0,128,255,.27)} .ds-bubble{position:absolute;left:120px;top:20px;width:36px;height:36px;border:3px solid #0060CC;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#FFFFFF;font-size:22px;box-sizing:border-box} .ds-crop-view{margin-top:16px;height:160px;border:2px solid #0060CC;display:flex;align-items:center;justify-content:center;font-size:22px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Drawing Set",
+    "overview": "The profile reads like a set of construction drawings issued for one product. Each picture is a numbered sheet: A-001 states what HagiCode is and how work moves through Dispatch, Watch, Answer and Accept, A-100 enlarges real screenshots of the multi-agent workspace as details, A-200 follows one afternoon of parallel sessions from dispatch to as-built. The Markdown between the sheets is the sheet index and the schedules: components, npm packages, repositories, revisions.\n\nBy day the sheets are whiteprints, blue line on white paper; by night they are cyanotypes, cyan line on navy ground. Everything is drawn: lettering is outlined technical lettering, structure is shown with frames, dimension strings, extension lines, chips and title blocks, and the only colour outside the blue family is the red of a rubber stamp. There are no badges, banners, gradients or shadows, because a drawing set has none.\n\nGitHub renders the profile as sanitized Markdown, so the whole system lives inside generated SVG and PNG files. The generator, not a stylesheet, is the source of truth.",
+    "keyCharacteristics": [
+      "Two-theme twins for every image, switched by `<picture>` and `prefers-color-scheme`.",
+      "Lettering converted to paths, so it renders the same on every machine.",
+      "A hard 22 px text floor in viewBox units; the generator refuses to fit smaller.",
+      "One motion only: the A-001 stamp presses onto the sheet once."
+    ],
+    "rules": [
+      {
+        "name": "The Redline Rule",
+        "body": "Red appears only inside a stamp. A red line, arrow, chip or heading is a defect.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same Drawing Rule",
+        "body": "Light and dark twins share geometry; only the palette changes.",
+        "section": "colors"
+      },
+      {
+        "name": "The 22 Floor Rule",
+        "body": "No text below 22 px in viewBox units. If a string does not fit at 22, shorten the string in `scripts/sheet_strings.py`; never lower the floor.",
+        "section": "typography"
+      },
+      {
+        "name": "The Breaking Rule",
+        "body": "German breaks at soft hyphens, CJK at zero-width spaces, and wrapped lines are balanced.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** change sheets by editing `scripts/build-sheets.py` or `scripts/sheet_strings.py` and regenerating all locales and both themes.",
+      "**Do** keep every image as a light and dark twin inside `<picture>`.",
+      "**Do** write alt text that says what the sheet states, in the README's language.",
+      "**Do** keep detail plates as crops of real product screenshots, with their provenance chunk."
+    ],
+    "donts": [
+      "**Don't** hand-edit generated SVG or PNG files in `profile/assets/`.",
+      "**Don't** add badges, banners, gradients, shadows or emoji headings.",
+      "**Don't** use red outside a stamp.",
+      "**Don't** letter text below 22 px, and don't use Ё/ё/Э/э in Russian strings (osifont lacks them)."
+    ]
+  }
+}

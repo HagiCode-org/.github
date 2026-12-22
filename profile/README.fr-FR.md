@@ -1,7 +1,5 @@
 <div align="center">
 
-# HagiCode
-
 <p>
   <a href="./README.md">English</a> ·
   <a href="./README.zh-CN.md">简体中文</a> ·
@@ -15,144 +13,121 @@
   <a href="./README.ru-RU.md">Русский</a>
 </p>
 
-<p><strong>HagiCode évite que l'IA perde le contexte pendant qu'elle modifie votre code : comprendre d'abord le dépôt, fixer le périmètre, puis exécuter en laissant une trace que vous pouvez relire.</strong></p>
-
-<p>Un atelier IA pour le développement de projets. Il se branche sur les Agent CLI et les modèles que vous utilisez déjà, sans changer d'éditeur.</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flow-fr-FR-dark.svg" />
-  <img src="./assets/hero-flow-fr-FR-light.svg" alt="HagiCode relie vos Agent CLI (Claude Code, Codex, GitHub Copilot, OpenCode et d'autres) à un atelier en quatre étapes : comprendre, cadrer, exécuter, revoir." width="740" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-a001-fr-FR-dark.svg" />
+  <img src="./assets/sheet-a001-fr-FR-light.svg" alt="Lancer plusieurs agents en parallèle : vous dirigez et vous validez. Parcours HagiCode : lancer plusieurs tâches à la fois, suivre plusieurs CLI d'agents en parallèle dans Command View, ne répondre qu'aux questions qui vous concernent, puis valider et commiter avec Super Commit." width="740" />
 </picture>
 
-<p>
-  <a href="https://docs.hagicode.com/fr-FR/installation/"><strong>Guide d'installation</strong></a>
-  ·
-  <a href="https://docs.hagicode.com/fr-FR/product-overview/">Présentation du produit</a>
-  ·
-  <a href="https://hagicode.com/">Site web</a>
-  ·
-  <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
-  ·
-  <a href="https://docs.hagicode.com/fr-FR/blog/">Blog</a>
-</p>
+<p><strong>Un chat est un seul fil. HagiCode est la couche au-dessus : lancer plusieurs sessions, les suivre dans Command View, ne répondre qu'aux questions qui vous concernent, puis valider et commiter avec Super Commit.</strong></p>
 
-<img src="./assets/workspace-overview.png" alt="Espace de travail HagiCode avec le tableau des sessions, les actions rapides et l'état des dépôts." width="100%" />
-
-</div>
-
----
-
-## En un coup d'œil
-
-- **Les principaux Agent CLI** dans un seul atelier : Claude Code, Codex, GitHub Copilot, OpenCode, et d'autres. Voir la [liste des outils pris en charge](https://docs.hagicode.com/fr-FR/related-software-installation/ai-agent-cli/).
-- **Windows, macOS et Linux**, en application de bureau ou en conteneur auto-hébergé.
-- **Fonctions principales gratuites.** Desktop, Container et Microsoft Store sont trois façons d'obtenir HagiCode, pas trois offres payantes.
-- **Lecture seule par défaut.** Une session normale ne fait que lire votre code ; passez en mode édition quand vous voulez des modifications.
-
-## Pour commencer
+<p>Un espace de travail IA pour le développement de projets. Gardez les CLI d'agents et les modèles que vous utilisez déjà, lancez plusieurs sessions en parallèle et ne répondez qu'à celles qui ont besoin de vous.</p>
 
 **1. Choisissez où l'exécuter.**
 
-| Vous travaillez sur | Choisissez | Requis sur la machine | |
-| --- | --- | --- | --- |
-| Windows | **Microsoft Store** | Node.js 24+ et Git | [Obtenir](https://apps.microsoft.com/detail/9N3PM0N3SVDW) |
-| macOS, Linux, ou Windows sans le Store | **Desktop** | Node.js 24+ et Git | [Télécharger](https://hagicode.com/desktop/) |
-| Un serveur, un NAS ou une équipe | **Container** (Docker Compose) | Docker. Ni Node.js ni Git requis | [Déployer](https://hagicode.com/container/) |
+<p>
+<a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-fr-FR-dark.svg" />  <img src="./assets/install-store-fr-FR-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · Obtenir" width="260" /></picture></a>
+<a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-fr-FR-dark.svg" />  <img src="./assets/install-desktop-fr-FR-light.svg" alt="Desktop · Windows · macOS · Linux · Node.js 24+ · Git · Télécharger" width="260" /></picture></a>
+<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-fr-FR-dark.svg" />  <img src="./assets/install-container-fr-FR-light.svg" alt="Container · Docker Compose · Docker uniquement · Déployer" width="260" /></picture></a>
+</p>
+
+<p>
+  <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
+  ·
+  <a href="https://hagicode.com/desktop/">Desktop</a>
+  ·
+  <a href="https://hagicode.com/container/">Container</a>
+</p>
+
+</div>
 
 Les instructions détaillées se trouvent dans le [guide d'installation](https://docs.hagicode.com/fr-FR/installation/).
 
 **2. Configurer.** Terminez l'[assistant de premier lancement](https://docs.hagicode.com/fr-FR/quick-start/wizard-setup/) et créez au moins un projet.
 
-**3. Démarrer une session.** Ouvrez d'abord une [session normale](https://docs.hagicode.com/fr-FR/quick-start/conversation-session/) en lecture seule pour comprendre le projet. Quand vous êtes prêt à modifier le code, passez en mode édition ou lancez une [session de proposition](https://docs.hagicode.com/fr-FR/quick-start/proposal-session/).
+**3. Lancer des sessions.** Donnez à chaque tâche sa propre [session](https://docs.hagicode.com/fr-FR/quick-start/conversation-session/) et lancez-en plusieurs à la fois ; Command View montre celles qui tournent et celles qui ont besoin de vous. Les petites tâches vont directement à un agent ; une [session de proposition](https://docs.hagicode.com/fr-FR/quick-start/proposal-session/) est un garde-fou facultatif pour les changements importants ou multi-dépôts.
 
-## Le déroulement d'une tâche de développement
+- **Les principaux Agent CLI** dans un seul atelier : Claude Code, Codex, GitHub Copilot, OpenCode, et d'autres. Voir la [liste des outils pris en charge](https://docs.hagicode.com/fr-FR/related-software-installation/ai-agent-cli/).
+- **Windows, macOS et Linux**, en application de bureau ou en conteneur auto-hébergé.
+- **Fonctions principales gratuites.** Desktop, Container et Microsoft Store sont trois façons d'obtenir HagiCode, pas trois offres payantes.
+- **Sessions en parallèle.** Faites tourner plusieurs sessions côte à côte, sur un ou plusieurs Agent CLI, et ne répondez qu'à celles qui posent une question.
 
-1. **Comprendre d'abord.** Analysez le code existant dans une session normale en lecture seule.
-2. **Fixer le périmètre.** Pour un changement complexe, choisissez le projet et les dépôts dans une session de proposition, puis mettez-vous d'accord sur les objectifs, les tâches et la validation avant toute modification.
-3. **Exécuter.** Passez en mode édition et avancez selon les objectifs, les tâches et la validation convenus.
-4. **Revoir et garder le contexte.** Vérifiez les sessions et l'état d'exécution dans l'atelier, et laissez AI Compose Commit organiser les commits. Les propositions et l'historique des commits restent disponibles, et MonoSpecs coordonne les changements entre plusieurs dépôts.
+## Liste des planches
 
-<p align="center">
-  <img src="./assets/create-proposal.png" alt="Panneau de nouvelle proposition : choisir le projet, marquer les dépôts en référence ou modifiables, et prévisualiser la demande combinée." width="100%" />
-  <img src="./assets/proposal-workflow.png" alt="Session de proposition avec toutes les étapes du workflow validées jusqu'à l'exécution, et la liste des tâches terminée." width="100%" />
-</p>
+- [A-100 · Détails](#a-100--détails)
+- [A-200 · Comment tournent les sessions en parallèle](#a-200--comment-tournent-les-sessions-en-parallèle)
+- [A-300 · Composants intégrés](#a-300--composants-intégrés)
+- [A-310 · Paquets npm](#a-310--paquets-npm)
+- [A-320 · Projets en vedette](#a-320--projets-en-vedette)
+- [A-900 · Révisions et support](#a-900--révisions-et-support)
 
-Pas besoin d'une proposition à chaque fois. Pour une question rapide sur le code, commencez par une session normale.
+## A-100 · Détails
 
-## Pourquoi HagiCode
-
-- **Du code IA piloté par des propositions** : `OpenSpec` relie périmètre, tâches, analyse d'impact, validation et exécution, au lieu de laisser un travail complexe se réduire à des modifications à l'aveugle.
-- **Votre Agent CLI et votre modèle** : le CLI et le modèle se choisissent séparément, sans vous lier à une combinaison par défaut.
-- **Un espace de développement complet** : `MonoSpecs` pour le périmètre multi-dépôts, `Skills` pour les extensions installables, `Vault` pour la connaissance réutilisable, `AI Compose Commit` et `code-server` pour tout terminer au même endroit.
-- **Un retour ludique fondé sur de vrais signaux** : succès, rapports quotidiens, multiplicateurs d'efficacité et débit de tokens rendent le travail long avec l'IA plus lisible. Cela fait partie de l'atelier, et vous pouvez l'ignorer.
-
-<p align="center">
-  <img src="./assets/skills-gallery.png" alt="Galerie Skills avec des skills recherchables et installables, et des filtres de source." width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/gamified-feedback.png" alt="Vue des succès montrant la progression quotidienne, les jalons à long terme et le retour ludique." width="100%" />
-</p>
-
-## Visite de l'espace de travail
-
-<p align="center">
-  <img src="./assets/art-repos-workbench.png" alt="Illustration : des tuiles de dépôts convergent vers une seule fenêtre d'espace de travail." width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/tour-session-board.png" alt="Tableau des sessions avec les colonnes Proposition et revue, Exécution et Archives ; chaque carte affiche son statut." width="100%" />
-</p>
-
-Les sessions sont classées par étape sur un même tableau. Chaque carte indique si elle est au brouillon, en cours, en attente de réponse ou terminée.
+Chaque détail est un recadrage d'une vraie capture d'écran d'un projet de démonstration, affiché presque en taille réelle sur un écran d'ordinateur. Le petit plan indique où se trouve la zone dans la fenêtre entière.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/session-statuses-fr-FR-dark.svg" />
-  <img src="./assets/session-statuses-fr-FR-light.svg" alt="Schéma : une session passe de Brouillon à En cours, puis à Exécution terminée et Terminée ; une boucle relie En cours et En attente de réponse." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-1-en-dark.png" />
+  <img src="./assets/detail-1-en-light.png" alt="Command View : la liste Needs you à gauche, et deux tuiles en attente de réponse, l'une sur la règle d'arrondi des factures, l'autre sur le mode sombre de l'écran des réglages." width="100%" />
 </picture>
 
-<p align="center">
-  <img src="./assets/tour-conversation-session.png" alt="Session normale : une question sur le code, une lecture de fichier visible dans la transcription et une réponse avec une modification suggérée." width="100%" />
-</p>
-
-Une session normale répond aux questions sur votre code. Chaque fichier lu apparaît dans la transcription, pour vérifier d'où vient la réponse.
-
-<p align="center">
-  <img src="./assets/tour-monospecs-git.png" alt="Détails du projet, onglet Git : trois dépôts sélectionnés et l'action Super Commit en haut à droite." width="100%" />
-</p>
-
-Sélectionnez plusieurs dépôts dans un même projet et lancez Super Commit sur eux depuis l'onglet Git.
+**1 · Command View.** Chaque session est une tuile en direct. Celles qui tournent continuent ; celles qui ont besoin d'une décision attendent votre réponse, et la liste Needs you à gauche les rassemble.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/super-commit-fr-FR-dark.svg" />
-  <img src="./assets/super-commit-fr-FR-light.svg" alt="Schéma : les dépôts sélectionnés passent par une seule action Super Commit, et chaque dépôt reçoit son propre commit." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-2-en-dark.png" />
+  <img src="./assets/detail-2-en-light.png" alt="Matrice des projets : lignes billing-api et orbit-mobile, colonnes Pending et In Progress, chaque case listant ses sessions et leur état." width="100%" />
 </picture>
 
-<p align="center">
-  <img src="./assets/tour-agents-workspace.png" alt="Espace des agents : les agents sont regroupés sous Claude Code et Codex, chacun avec son modèle." width="100%" />
-</p>
+**2 · Matrice des projets.** Les sessions sont rangées par projet et par état : vous voyez d'un coup d'œil quel projet vous attend.
 
-Les agents sont regroupés par Agent CLI, et chacun affiche le modèle qu'il utilise.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-3-en-dark.png" />
+  <img src="./assets/detail-3-en-light.png" alt="Détails du projet, onglet Git : le dépôt Orbit Web avec le bouton Super Commit et six fichiers modifiés regroupés par type de changement." width="100%" />
+</picture>
 
-<p align="center">
-  <img src="./assets/tour-vault-browser.png" alt="Navigateur de Vault : les Vault enregistrés à gauche, un arbre de dossiers et une note Markdown à droite." width="100%" />
-</p>
+**3 · Super Commit.** Lit vos changements en cours et les regroupe en Conventional Commits, chacun dans le bon dépôt.
 
-Le Vault rassemble dépôts de référence et notes ; vous parcourez leurs fichiers depuis l'espace de travail.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-4-en-dark.png" />
+  <img src="./assets/detail-4-en-light.png" alt="Tableau Cadence : des déclencheurs comme Nightly dependency check, Weekday code sweep et Use leftover quota, reliés aux HagiTasks qu'ils lancent." width="100%" />
+</picture>
 
-<p align="center">
-  <img src="./assets/art-agent-hub.png" alt="Illustration : des badges géométriques gravitent autour d'un centre lumineux." width="100%" />
-</p>
+**4 · Cadence.** Les déclencheurs lancent les HagiTasks selon votre calendrier ou quand du quota se libère, sans surveillance.
 
-## Composants intégrés
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-5-en-dark.png" />
+  <img src="./assets/detail-5-en-light.png" alt="Tableau Backlog : colonnes To do et In progress avec des stories, des tâches et des bugs, leurs responsables et échéances, dont deux éléments bloqués." width="100%" />
+</picture>
+
+**5 · Backlog.** Déposez stories, tâches et bugs pour que les agents s'en chargent. Le matin, Command View montre ce qui est terminé et ce qui a besoin de vous.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detail-6-en-dark.png" />
+  <img src="./assets/detail-6-en-light.png" alt="Espace Agents : les agents regroupés sous OpenCode, Claude Code et Codex, chacun avec son modèle." width="100%" />
+</picture>
+
+**6 · Agents.** Gardez les Agent CLI que vous utilisez déjà. Les agents sont regroupés par Agent CLI, chacun avec son modèle, et plusieurs tournent côte à côte.
+
+## A-200 · Comment tournent les sessions en parallèle
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-a200-fr-FR-dark.svg" />
+  <img src="./assets/sheet-a200-fr-FR-light.svg" alt="La planche A-200 suit un après-midi. Un correctif, une revue et une doc sont lancés ensemble. Command View affiche six sessions, dont deux ont besoin de vous. Une question, suivre le thème du système ou ajouter un interrupteur manuel, reçoit sa réponse et la session reprend. Une fois le travail terminé, Super Commit crée un commit dans chaque dépôt : web, api et docs." width="740" />
+</picture>
+
+1. **Lancer les tâches.** Chaque tâche a sa session. Plusieurs sessions démarrent ensemble, chacune avec l'Agent CLI et le modèle de votre choix.
+2. **Tout voir d'un coup.** Command View affiche chaque session comme une tuile en direct, et la matrice des projets les range par projet et par état.
+3. **Répondre aux questions.** Seules les sessions qui ont besoin de vous posent une question ; les autres continuent.
+4. **Valider et commiter.** Vérifiez les résultats, puis laissez Super Commit regrouper les changements en Conventional Commits dans les bons dépôts. Les traces des propositions restent disponibles.
+
+Les petites tâches vont directement à un agent. Une proposition est un garde-fou facultatif pour les changements importants ou multi-dépôts.
+
+## A-300 · Composants intégrés
 
 Les outils sur lesquels HagiCode s'appuie ou auxquels il se connecte. La plupart sont facultatifs et s'activent au besoin. L'onglet Paramètres → Intégration regroupe Git, GitHub, TokenMonitor et Code Server.
 
 | Domaine | Composant | Rôle dans HagiCode |
 | --- | --- | --- |
 | **Agents et modèles** | [Agent CLI](https://docs.hagicode.com/fr-FR/related-software-installation/ai-agent-cli/) | Claude Code, Codex, GitHub Copilot, OpenCode et d'autres s'exécutent dans l'atelier. |
-| **Spécifications et périmètre** | [OpenSpec](https://docs.hagicode.com/fr-FR/related-software-installation/openspec/intro-openspec/) | Workflow piloté par des propositions qui relie périmètre, tâches, validation et exécution. |
-|  | [MonoSpecs](https://docs.hagicode.com/fr-FR/guides/monospecs/) | Gère les relations entre dépôts et le périmètre des changements sur plusieurs dépôts. |
+| **Spécifications et périmètre** | [MonoSpecs](https://docs.hagicode.com/fr-FR/guides/monospecs/) | Gère les relations entre dépôts et le périmètre des changements sur plusieurs dépôts. |
 | **Code et gestion de versions** | [Git](https://docs.hagicode.com/fr-FR/user-guide/settings/#git) | Les profils Git donnent un auteur explicite aux commits IA. Surveillance de l'état des projets actifs en option. |
 |  | [GitHub](https://docs.hagicode.com/fr-FR/user-guide/settings/#github) | Réutilise votre session `gh` locale pour synchroniser les sessions et importer des données GitHub. Le jeton reste uniquement en mémoire. |
 |  | [code-server](https://docs.hagicode.com/fr-FR/user-guide/settings/#code-server) | Point d'entrée d'édition dans le navigateur, pour terminer une modification sans quitter l'atelier. Les paramètres affichent sa configuration et son état, en lecture seule. |
@@ -161,26 +136,7 @@ Les outils sur lesquels HagiCode s'appuie ou auxquels il se connecte. La plupart
 | **Saisie et retours** | [TokenMonitor](https://docs.hagicode.com/fr-FR/user-guide/settings/#tokenmonitor) | Affiche dans la barre d'état la consommation de tokens et le coût du jour issus de l'application de bureau TokenMonitor. Ajoutez l'adresse et le secret HostHub pour une mise à jour quasi temps réel. |
 |  | [Saisie vocale Doubao](https://docs.hagicode.com/fr-FR/guides/voice-recognition/doubao/) | Dictez propositions, commentaires et messages de session grâce à la reconnaissance vocale Doubao (豆包). |
 
-## Pour qui
-
-- **Un bon choix** : les développeurs et les équipes qui gèrent plusieurs dépôts et veulent planifier les changements complexes avant de les exécuter, ou qui utilisent déjà Claude Code, Codex ou un autre Agent CLI et veulent les réunir dans un seul atelier.
-- **Pas indispensable** : si vous voulez seulement quelques lignes de complétion dans votre éditeur, vos outils actuels suffisent.
-
-## Extensions
-
-Les détails de Plus et des DLC sont sur le site de documentation. L'application principale Steam a été retirée ; voir la [FAQ sur l'état de Steam](https://docs.hagicode.com/faq/steam-distribution-status/).
-
-- [Hagicode Plus](https://docs.hagicode.com/bundles/hagicode-plus/) — offre groupée et conseils de mise à niveau
-- [Turbo Engine DLC](https://docs.hagicode.com/dlc/turbo-engine-dlc/) — plus de propositions en parallèle, ainsi que des thèmes de documents, une signature personnalisée, le branding et des avatars (Microsoft Store, achat unique)
-
-## Projets en vedette
-
-- **[site](https://github.com/HagiCode-org/site)** - Site marketing officiel et dépôt GitHub public d'accueil
-- **[desktop](https://github.com/HagiCode-org/desktop)** - Client de bureau pour les workflows HagiCode local-first
-- **[container](https://github.com/HagiCode-org/container)** - Déploiement auto-hébergé pour les équipes et les environnements serveur
-- **[docs](https://github.com/HagiCode-org/docs)** - Site de documentation avec la présentation de référence du produit et les guides
-
-## Paquets npm
+## A-310 · Paquets npm
 
 | Paquet | Rôle | npm |
 | --- | --- | --- |
@@ -199,12 +155,27 @@ Les détails de Plus et des DLC sont sur le site de documentation. L'application
 | [`@hagicode/hagilight-docusaurus`](https://www.npmjs.com/package/@hagicode/hagilight-docusaurus) | Extension Docusaurus pour les fonctions de site HagiCode : pied de page, analytics, SEO, plan du site, RSS. | ![npm version](https://img.shields.io/npm/v/%40hagicode%2Fhagilight-docusaurus?logo=npm&color=cb3837&label=npm) |
 | [`@hagicode/hagilight-mermaid`](https://www.npmjs.com/package/@hagicode/hagilight-mermaid) | Rendu Mermaid indépendant du framework, au style HagiCode, pour les sites Astro, Starlight et Docusaurus. | ![npm version](https://img.shields.io/npm/v/%40hagicode%2Fhagilight-mermaid?logo=npm&color=cb3837&label=npm) |
 
-## Support
+## A-320 · Projets en vedette
 
+| Dépôt | Rôle |
+| --- | --- |
+| [site](https://github.com/HagiCode-org/site) | Site marketing officiel et dépôt GitHub public d'accueil |
+| [desktop](https://github.com/HagiCode-org/desktop) | Client de bureau pour les workflows HagiCode local-first |
+| [container](https://github.com/HagiCode-org/container) | Déploiement auto-hébergé pour les équipes et les environnements serveur |
+| [docs](https://github.com/HagiCode-org/docs) | Site de documentation avec la présentation de référence du produit et les guides |
+
+## A-900 · Révisions et support
+
+Révision actuelle : Desktop Stable v0.1.91, planches émises le 2026-12-21.
+
+- [Site web](https://hagicode.com/)
+- [Présentation du produit](https://docs.hagicode.com/fr-FR/product-overview/)
 - [Documentation](https://docs.hagicode.com/fr-FR/)
 - [Blog](https://docs.hagicode.com/fr-FR/blog/)
 - [Organisation GitHub](https://github.com/HagiCode-org)
 - [Issues](https://github.com/HagiCode-org/site/issues)
 - [Calculateur de remplacement par l'IA](https://cost.hagicode.com)
 
-Prêt à découvrir toute l'histoire du produit ? Commencez sur [hagicode.com](https://hagicode.com/) et choisissez le chemin qui correspond à votre workflow.
+**Extensions** : Les détails de Plus et des DLC sont sur le site de documentation. L'application principale Steam a été retirée ; voir la [FAQ sur l'état de Steam](https://docs.hagicode.com/faq/steam-distribution-status/). [Hagicode Plus](https://docs.hagicode.com/bundles/hagicode-plus/) · [Turbo Engine DLC](https://docs.hagicode.com/dlc/turbo-engine-dlc/)
+
+**Prêt à lancer plusieurs agents à la fois ?** Installez HagiCode, gardez l'Agent CLI que vous utilisez déjà et lancez vos premières sessions : [hagicode.com](https://hagicode.com/).
