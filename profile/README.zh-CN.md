@@ -161,7 +161,7 @@ HagiCode 所依托或接入的工具。大多数是可选的，需要时再开�
 | --- | --- |
 | [site](https://github.com/HagiCode-org/site) | 官方营销网站与公开 GitHub 落地仓库 |
 | [desktop](https://github.com/HagiCode-org/desktop) | 面向本地优先 HagiCode 工作流的桌面客户端 |
-| [container](https://github.com/HagiCode-org/container) | 面向团队与服务器环境的自托管部署方案 |
+| [cli](https://github.com/HagiCode-org/cli) | `hagi` 命令行，在终端管理项目、提案、Vault、会话和 AutoTask |
 | [docs](https://github.com/HagiCode-org/docs) | 提供规范产品概览与指南的文档站点 |
 
 ## A-900 · 版本与支持

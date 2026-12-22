@@ -161,7 +161,7 @@
 | --- | --- |
 | [site](https://github.com/HagiCode-org/site) | Официальный маркетинговый сайт и публичный стартовый репозиторий на GitHub |
 | [desktop](https://github.com/HagiCode-org/desktop) | Настольный клиент для локальных сценариев HagiCode |
-| [container](https://github.com/HagiCode-org/container) | Развёртывание на собственных серверах для команд и серверных сред |
+| [cli](https://github.com/HagiCode-org/cli) | Команда `hagi`: проекты, предложения, хранилища, чат и AutoTask из терминала |
 | [docs](https://github.com/HagiCode-org/docs) | Сайт документации с эталонным обзором продукта и руководствами |
 
 ## A-900 · Версии и поддержка

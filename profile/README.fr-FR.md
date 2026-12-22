@@ -161,7 +161,7 @@ Les outils sur lesquels HagiCode s'appuie ou auxquels il se connecte. La plupart
 | --- | --- |
 | [site](https://github.com/HagiCode-org/site) | Site marketing officiel et dépôt GitHub public d'accueil |
 | [desktop](https://github.com/HagiCode-org/desktop) | Client de bureau pour les workflows HagiCode local-first |
-| [container](https://github.com/HagiCode-org/container) | Déploiement auto-hébergé pour les équipes et les environnements serveur |
+| [cli](https://github.com/HagiCode-org/cli) | La commande `hagi` : projets, propositions, vaults, chat et AutoTask depuis le terminal |
 | [docs](https://github.com/HagiCode-org/docs) | Site de documentation avec la présentation de référence du produit et les guides |
 
 ## A-900 · Révisions et support

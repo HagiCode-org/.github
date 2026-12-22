@@ -161,7 +161,7 @@ HagiCode가 기반으로 삼거나 연결하는 도구입니다. 대부분 선�
 | --- | --- |
 | [site](https://github.com/HagiCode-org/site) | 공식 마케팅 사이트이자 공개 GitHub 랜딩 저장소 |
 | [desktop](https://github.com/HagiCode-org/desktop) | 로컬 우선 HagiCode 워크플로를 위한 데스크톱 클라이언트 |
-| [container](https://github.com/HagiCode-org/container) | 팀과 서버 환경을 위한 자체 호스팅 배포 방식 |
+| [cli](https://github.com/HagiCode-org/cli) | `hagi` 명령. 터미널에서 프로젝트, 제안, Vault, 채팅, AutoTask를 관리 |
 | [docs](https://github.com/HagiCode-org/docs) | 제품 개요와 가이드의 기준이 되는 문서 사이트 |
 
 ## A-900 · 개정 및 지원

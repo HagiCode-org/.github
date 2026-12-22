@@ -161,7 +161,7 @@ HagiCode が土台にしている、または接続しているツールです�
 | --- | --- |
 | [site](https://github.com/HagiCode-org/site) | 公式マーケティングサイトと、公開 GitHub のランディングリポジトリ |
 | [desktop](https://github.com/HagiCode-org/desktop) | ローカルファーストの HagiCode ワークフロー向けデスクトップクライアント |
-| [container](https://github.com/HagiCode-org/container) | チームやサーバー環境向けのセルフホスト展開 |
+| [cli](https://github.com/HagiCode-org/cli) | `hagi` コマンド。ターミナルからプロジェクト、提案、Vault、チャット、AutoTask を管理 |
 | [docs](https://github.com/HagiCode-org/docs) | 製品概要とガイドの正本となるドキュメントサイト |
 
 ## A-900 · 改訂とサポート
