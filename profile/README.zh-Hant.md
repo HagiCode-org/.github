@@ -27,15 +27,12 @@
 <p>
 <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-zh-Hant-dark.svg" />  <img src="./assets/install-store-zh-Hant-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · 前往取得" width="260" /></picture></a>
 <a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-zh-Hant-dark.svg" />  <img src="./assets/install-desktop-zh-Hant-light.svg" alt="桌面版 · Windows · macOS · Linux · Node.js 24+ · Git · 下載" width="260" /></picture></a>
-<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-zh-Hant-dark.svg" />  <img src="./assets/install-container-zh-Hant-light.svg" alt="容器版 · Docker Compose · 只需 Docker · 部署" width="260" /></picture></a>
 </p>
 
 <p>
   <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
   ·
   <a href="https://hagicode.com/desktop/">桌面版</a>
-  ·
-  <a href="https://hagicode.com/container/">容器版</a>
 </p>
 
 </div>
@@ -47,8 +44,8 @@
 **3. 派出工作階段。** 每個任務開一個[工作階段](https://docs.hagicode.com/zh-Hant/quick-start/conversation-session/)，可以同時開好幾個；指揮檢視會標出哪些在執行、哪些需要你。小任務直接交給 Agent；[提案工作階段](https://docs.hagicode.com/zh-Hant/quick-start/proposal-session/)只是大型或跨儲存庫變更時可選的把關環節。
 
 - **主流 Agent CLI**，同一個工作台，如 Claude Code、Codex、GitHub Copilot、OpenCode 等，完整清單見[支援範圍](https://docs.hagicode.com/zh-Hant/related-software-installation/ai-agent-cli/)。
-- **Windows、macOS、Linux 皆可使用**，可選桌面版或自行託管的容器。
-- **基礎功能免費。** Desktop、Container、Microsoft Store 是三種取得方式，不是三檔付費版本。
+- **Windows、macOS、Linux 皆可使用**，安裝桌面版即可；Windows 也可以從 Microsoft Store 安裝。
+- **基礎功能免費。** Desktop 和 Microsoft Store 是兩種取得方式，不是兩檔付費版本。
 - **工作階段並行。** 多個工作階段並排執行，可以都用同一個 Agent CLI，也可以混用幾個，只回答主動提問的那些。
 
 ## 圖紙目錄
@@ -166,7 +163,7 @@ HagiCode 所依託或接入的工具。大多數是選用的，需要時再開�
 
 ## A-900 · 版本與支援
 
-目前版本：Desktop Stable v0.1.91，圖紙簽發於 2026-12-21。
+目前版本：[Desktop Stable v0.8.0](https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0)，圖紙簽發於 2026-12-22。
 
 - [官網](https://hagicode.com/)
 - [產品概覽](https://docs.hagicode.com/zh-Hant/product-overview/)

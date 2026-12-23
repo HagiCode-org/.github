@@ -3,7 +3,7 @@
 
 Writes into profile/assets/:
   sheet-a001-<locale>-<theme>.svg        hero sheet (A-001)
-  install-<kind>-<locale>-<theme>.svg    install tabs (store, desktop, container)
+  install-<kind>-<locale>-<theme>.svg    install tabs (store, desktop)
   sheet-a200-<locale>-<theme>.svg        flow sheet (A-200)
   detail-<n>-<theme>.png                 zoomed screenshot details (A-100)
 
@@ -35,8 +35,8 @@ ASSETS = ROOT / "profile" / "assets"
 OSIFONT = ROOT / "scripts" / "fonts" / "osifont-lgpl3fe.ttf"
 
 ORG = "HagiCode-org"
-VERSION = "Desktop Stable v0.1.91"
-ISSUED = "2026-12-21"
+VERSION = "Desktop Stable v0.8.0"
+ISSUED = "2026-12-22"
 
 THEMES = {
     "light": {"bg": "#FFFFFF", "line": "#0060CC", "text": "#0060CC", "accent": "#0080FF", "faint": "#8AA9D6", "red": "#D7263D", "tint": "#0080FF", "tint_op": 0.07},
@@ -582,7 +582,7 @@ def main():
                     f"sheet-a001-{loc}-{theme}.svg": hero(loc, theme, L),
                     f"sheet-a200-{loc}-{theme}.svg": flow(loc, theme, L),
                 }
-                for kind in ("store", "desktop", "container"):
+                for kind in ("store", "desktop"):
                     files[f"install-{kind}-{loc}-{theme}.svg"] = install_tab(loc, theme, kind, L)
                 for name, body in files.items():
                     (ASSETS / name).write_text(body, encoding="utf-8")

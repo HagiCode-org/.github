@@ -27,15 +27,12 @@
 <p>
 <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-pt-BR-dark.svg" />  <img src="./assets/install-store-pt-BR-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · Obter" width="260" /></picture></a>
 <a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-pt-BR-dark.svg" />  <img src="./assets/install-desktop-pt-BR-light.svg" alt="Desktop · Windows · macOS · Linux · Node.js 24+ · Git · Baixar" width="260" /></picture></a>
-<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-pt-BR-dark.svg" />  <img src="./assets/install-container-pt-BR-light.svg" alt="Container · Docker Compose · Apenas Docker · Implantar" width="260" /></picture></a>
 </p>
 
 <p>
   <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
   ·
   <a href="https://hagicode.com/desktop/">Desktop</a>
-  ·
-  <a href="https://hagicode.com/container/">Container</a>
 </p>
 
 </div>
@@ -47,8 +44,8 @@ As instruções passo a passo estão no [guia de instalação](https://docs.hagi
 **3. Dispare sessões.** Dê a cada tarefa a sua própria [sessão](https://docs.hagicode.com/pt-BR/quick-start/conversation-session/) e inicie várias de uma vez; o Command View mostra quais estão rodando e quais precisam de você. Tarefas pequenas vão direto para um agente; uma [sessão de proposta](https://docs.hagicode.com/pt-BR/quick-start/proposal-session/) é uma etapa opcional para mudanças grandes ou entre vários repositórios.
 
 - **Os principais Agent CLIs** em um só workbench, como Claude Code, Codex, GitHub Copilot, OpenCode e outros. Veja a [lista de compatíveis](https://docs.hagicode.com/pt-BR/related-software-installation/ai-agent-cli/).
-- **Windows, macOS e Linux**, como aplicativo desktop ou contêiner auto-hospedado.
-- **Recursos principais gratuitos.** Desktop, Container e Microsoft Store são três formas de obter o HagiCode, não três planos pagos.
+- **Windows, macOS e Linux** com o aplicativo desktop; no Windows, também pela Microsoft Store.
+- **Recursos principais gratuitos.** Desktop e Microsoft Store são duas formas de obter o HagiCode, não dois planos pagos.
 - **Sessões em paralelo.** Rode várias sessões lado a lado, com um ou vários Agent CLIs, e responda só às que perguntam.
 
 ## Índice de folhas
@@ -166,7 +163,7 @@ Ferramentas em que o HagiCode se apoia ou às quais se conecta. A maioria é opc
 
 ## A-900 · Revisões e suporte
 
-Revisão atual: Desktop Stable v0.1.91, folhas emitidas em 2026-12-21.
+Revisão atual: [Desktop Stable v0.8.0](https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0), folhas emitidas em 2026-12-22.
 
 - [Site](https://hagicode.com/)
 - [Visão geral do produto](https://docs.hagicode.com/pt-BR/product-overview/)

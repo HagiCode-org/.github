@@ -7,13 +7,13 @@ Generated assets are rebuilt, never edited by hand: change `scripts/build-sheets
 ## Generated drawing sheets
 
 ### sheet-a001-{locale}-{light,dark}.svg
-- Theme: Hero sheet A-001: "HagiCode", the subtitle, the Agent CLI inlets (Claude Code, Codex, GitHub Copilot, OpenCode), the four stages as a dimension string (Dispatch, Watch, Answer, Accept) with one note per stage, the title block (HagiCode-org, Desktop Stable v0.1.91, issue date) and the ISSUED FOR USE stamp.
+- Theme: Hero sheet A-001: "HagiCode", the subtitle, the Agent CLI inlets (Claude Code, Codex, GitHub Copilot, OpenCode), the four stages as a dimension string (Dispatch, Watch, Answer, Accept) with one note per stage, the title block (HagiCode-org, Desktop Stable v0.8.0, issue date) and the ISSUED FOR USE stamp.
 - Source: `scripts/build-sheets.py` (`hero()`), strings from `scripts/sheet_strings.py`. 740x502 viewBox.
 - Notes: The stamp presses in once (CSS scale, no opacity change), disabled under `prefers-reduced-motion`. Lettering is outlined to paths, so there is no live text.
 
-### install-{store,desktop,container}-{locale}-{light,dark}.svg
+### install-{store,desktop}-{locale}-{light,dark}.svg
 - Theme: Install tabs under the hero: name, platform, what the host needs, call to action.
-- Source: `scripts/build-sheets.py` (`install_tab()`). 360x184 viewBox, transparent outside the tab. Shown at `width="280"` inside a link; the READMEs repeat the three links as text.
+- Source: `scripts/build-sheets.py` (`install_tab()`). 360x184 viewBox, transparent outside the tab. Shown at `width="260"` inside a link; the READMEs repeat the two links as text. The Container tab was removed on 2026-12-22 (install path retired on the site and docs).
 
 ### sheet-a200-{locale}-{light,dark}.svg
 - Theme: Flow sheet A-200. One afternoon of parallel sessions ("a fix, a review and a doc"): three tasks dispatched together, a Command View wall of six sessions with two needing you, one question answered (follow the system theme or add a manual switch), then Completed (AS-BUILT) and Super Commit with one commit per repository (web, api, docs).

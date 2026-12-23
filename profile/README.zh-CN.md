@@ -27,15 +27,12 @@
 <p>
 <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-zh-CN-dark.svg" />  <img src="./assets/install-store-zh-CN-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · 前往获取" width="260" /></picture></a>
 <a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-zh-CN-dark.svg" />  <img src="./assets/install-desktop-zh-CN-light.svg" alt="桌面版 · Windows · macOS · Linux · Node.js 24+ · Git · 下载" width="260" /></picture></a>
-<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-zh-CN-dark.svg" />  <img src="./assets/install-container-zh-CN-light.svg" alt="容器版 · Docker Compose · 只需 Docker · 部署" width="260" /></picture></a>
 </p>
 
 <p>
   <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
   ·
   <a href="https://hagicode.com/desktop/">桌面版</a>
-  ·
-  <a href="https://hagicode.com/container/">容器版</a>
 </p>
 
 </div>
@@ -47,8 +44,8 @@
 **3. 派出会话。** 每个任务开一个[会话](https://docs.hagicode.com/quick-start/conversation-session/)，可以同时开好几个；指挥视图会标出哪些在运行、哪些需要你。小任务直接交给 Agent；[提案会话](https://docs.hagicode.com/quick-start/proposal-session/)只是大型或跨仓库改动时可选的把关环节。
 
 - **主流 Agent CLI**，同一个工作台，如 Claude Code、Codex、GitHub Copilot、OpenCode 等，完整列表见[支持范围](https://docs.hagicode.com/related-software-installation/ai-agent-cli/)。
-- **Windows、macOS、Linux 均可使用**，可选桌面版或自托管容器。
-- **基础功能免费。** Desktop、Container、Microsoft Store 是三种获取方式，不是三档付费版本。
+- **Windows、macOS、Linux 均可使用**，装桌面版即可；Windows 也可以从 Microsoft Store 安装。
+- **基础功能免费。** Desktop 和 Microsoft Store 是两种获取方式，不是两档付费版本。
 - **会话并行。** 多个会话并排运行，可以都用同一个 Agent CLI，也可以混用几个，只回答主动提问的那些。
 
 ## 图纸目录
@@ -166,7 +163,7 @@ HagiCode 所依托或接入的工具。大多数是可选的，需要时再开�
 
 ## A-900 · 版本与支持
 
-当前版本：Desktop Stable v0.1.91，图纸签发于 2026-12-21。
+当前版本：[Desktop Stable v0.8.0](https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0)，图纸签发于 2026-12-22。
 
 - [官网](https://hagicode.com/)
 - [产品概览](https://docs.hagicode.com/product-overview/)

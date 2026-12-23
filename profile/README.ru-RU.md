@@ -27,15 +27,12 @@
 <p>
 <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-ru-RU-dark.svg" />  <img src="./assets/install-store-ru-RU-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · Получить" width="260" /></picture></a>
 <a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-ru-RU-dark.svg" />  <img src="./assets/install-desktop-ru-RU-light.svg" alt="Desktop · Windows · macOS · Linux · Node.js 24+ · Git · Скачать" width="260" /></picture></a>
-<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-ru-RU-dark.svg" />  <img src="./assets/install-container-ru-RU-light.svg" alt="Container · Docker Compose · Только Docker · Развернуть" width="260" /></picture></a>
 </p>
 
 <p>
   <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
   ·
   <a href="https://hagicode.com/desktop/">Desktop</a>
-  ·
-  <a href="https://hagicode.com/container/">Container</a>
 </p>
 
 </div>
@@ -47,8 +44,8 @@
 **3. Запустите сессии.** Дайте каждой задаче свою [сессию](https://docs.hagicode.com/ru-RU/quick-start/conversation-session/) и запускайте несколько сразу; Command View показывает, какие работают, а каким нужен ваш ответ. Небольшие задачи сразу уходят агенту; [сессия предложения](https://docs.hagicode.com/ru-RU/quick-start/proposal-session/) — необязательная проверка для крупных изменений и изменений в нескольких репозиториях.
 
 - **Основные Agent CLI** в одной рабочей среде: Claude Code, Codex, GitHub Copilot, OpenCode и другие. Полный перечень — в [списке поддерживаемых](https://docs.hagicode.com/ru-RU/related-software-installation/ai-agent-cli/).
-- **Windows, macOS и Linux** — как настольное приложение или как контейнер на вашем сервере.
-- **Основные функции бесплатны.** Desktop, Container и Microsoft Store — это три способа получить HagiCode, а не три платных тарифа.
+- **Windows, macOS и Linux** через настольное приложение; на Windows его можно установить и из Microsoft Store.
+- **Основные функции бесплатны.** Desktop и Microsoft Store — это два способа получить HagiCode, а не два платных тарифа.
 - **Параллельные сессии.** Запускайте несколько сессий рядом, на одном Agent CLI или на нескольких, и отвечайте только тем, кто спрашивает.
 
 ## Перечень листов
@@ -166,7 +163,7 @@
 
 ## A-900 · Версии и поддержка
 
-Текущая версия: Desktop Stable v0.1.91, листы выпущены 2026-12-21.
+Текущая версия: [Desktop Stable v0.8.0](https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0), листы выпущены 2026-12-22.
 
 - [Сайт](https://hagicode.com/)
 - [Обзор продукта](https://docs.hagicode.com/ru-RU/product-overview/)

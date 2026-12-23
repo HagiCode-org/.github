@@ -134,7 +134,7 @@ A monochrome blue drawing in two printing processes, with red held back for stam
 
 ### Hierarchy
 - **Sheet Display** (64 px, heaviest stroke): the word HagiCode on A-001 only.
-- **Tab Title** (38 px, fitted down to 30): Microsoft Store, Desktop, Container.
+- **Tab Title** (38 px, fitted down to 30): Microsoft Store, Desktop.
 - **Stage** (32 px, fitted down to 26): Dispatch, Watch, Answer, Accept on the dimension string.
 - **Sheet Heading** (30 px, fitted down to 22): the example line on A-200 (a fix, a review and a doc, one afternoon).
 - **Subtitle** (26 px, fitted down to 22): the product line under HagiCode; the tab call to action.

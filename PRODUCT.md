@@ -26,11 +26,11 @@ HagiCode is an AI workbench for project development. A chat is one thread; HagiC
 
 ## Operating Context
 
-Windows, macOS and Linux, as a desktop app, a Microsoft Store app or a self-hosted container (Docker Compose). Desktop and Store need Node.js 24+ and Git on the host; the container needs only Docker.
+Windows, macOS and Linux with the desktop app; on Windows also as a Microsoft Store app. Both need Node.js 24+ and Git on the host. The self-hosted container is no longer an install path: hagicode.com retired its container page and docs.hagicode.com lists only Store and Desktop (2026-12-22), so the profile does not promote it.
 
 ## Capabilities and Constraints
 
-- Core features are free. Desktop, Container and Microsoft Store are three ways to get HagiCode, not paid tiers. Paid add-ons: Hagicode Plus, Turbo Engine DLC (Microsoft Store, one-time purchase).
+- Core features are free. Desktop and Microsoft Store are two ways to get HagiCode, not paid tiers. Paid add-ons: Hagicode Plus, Turbo Engine DLC (Microsoft Store, one-time purchase).
 - The Steam main application is retired; its art in `profile/assets/steam/` is not to be used.
 - The page is GitHub-rendered Markdown and HTML (no CSS, no JS); visuals are images only (PNG, SVG with internal CSS), light/dark switched by `<picture>` and `prefers-color-scheme`.
 - The profile must keep real product screenshots, the full npm package table and the integrated components table (confirmed 2026-12-21). The add-ons section may move to the docs site.
@@ -44,7 +44,7 @@ Windows, macOS and Linux, as a desktop app, a Microsoft Store app or a self-host
 ## Evidence on Hand
 
 - Product screenshots from the hagicode.com homepage showcase (Command View, project matrix, Git management, Cadence, Backlog, Agents), English and Simplified Chinese, light and dark (`profile/assets/source/`, sources in `profile/assets/asset-map.md`).
-- Released version: Desktop Stable v0.1.91 (badge). 14 published npm packages under `@hagicode/`.
+- Released version: Desktop Stable v0.8.0 (stable channel of https://index.hagicode.com/desktop/index.json, release https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0; checked 2026-12-22). 14 published npm packages under `@hagicode/`.
 - Links: hagicode.com, docs.hagicode.com, Microsoft Store listing 9N3PM0N3SVDW, cost.hagicode.com.
 - No testimonials, user counts, star counts, benchmarks or customer logos exist; none may be invented.
 

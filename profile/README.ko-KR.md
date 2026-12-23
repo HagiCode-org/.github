@@ -27,15 +27,12 @@
 <p>
 <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-ko-KR-dark.svg" />  <img src="./assets/install-store-ko-KR-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · 받기" width="260" /></picture></a>
 <a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-ko-KR-dark.svg" />  <img src="./assets/install-desktop-ko-KR-light.svg" alt="Desktop · Windows · macOS · Linux · Node.js 24+ · Git · 다운로드" width="260" /></picture></a>
-<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-ko-KR-dark.svg" />  <img src="./assets/install-container-ko-KR-light.svg" alt="Container · Docker Compose · Docker만 필요 · 배포" width="260" /></picture></a>
 </p>
 
 <p>
   <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
   ·
   <a href="https://hagicode.com/desktop/">Desktop</a>
-  ·
-  <a href="https://hagicode.com/container/">Container</a>
 </p>
 
 </div>
@@ -47,8 +44,8 @@
 **3. 세션 보내기.** 작업마다 [세션](https://docs.hagicode.com/ko-KR/quick-start/conversation-session/)을 하나씩 만들고 여러 개를 동시에 시작하세요. Command View에서 실행 중인 세션과 답변이 필요한 세션을 구분해 보여 줍니다. 작은 작업은 Agent에게 바로 맡기고, [제안 세션](https://docs.hagicode.com/ko-KR/quick-start/proposal-session/)은 큰 변경이나 여러 저장소에 걸친 변경을 위한 선택적 검토 단계로 씁니다.
 
 - **주요 Agent CLI**를 하나의 워크벤치에서 사용합니다. Claude Code, Codex, GitHub Copilot, OpenCode 등을 지원하며, 전체 목록은 [지원 범위](https://docs.hagicode.com/ko-KR/related-software-installation/ai-agent-cli/)에서 확인하세요.
-- **Windows, macOS, Linux**를 지원하며, 데스크톱 앱이나 자체 호스팅 컨테이너로 사용할 수 있습니다.
-- **핵심 기능은 무료입니다.** Desktop, Container, Microsoft Store는 받는 방법이 세 가지일 뿐, 유료 요금제가 세 가지가 아닙니다.
+- **Windows, macOS, Linux**에서 데스크톱 앱으로 사용할 수 있고, Windows에서는 Microsoft Store로도 설치할 수 있습니다.
+- **핵심 기능은 무료입니다.** Desktop과 Microsoft Store는 받는 방법이 두 가지일 뿐, 유료 요금제가 두 가지가 아닙니다.
 - **병렬 세션.** Agent CLI 하나로든 여러 개로든 세션을 나란히 실행하고, 질문하는 세션에만 답합니다.
 
 ## 도면 목록
@@ -166,7 +163,7 @@ HagiCode가 기반으로 삼거나 연결하는 도구입니다. 대부분 선�
 
 ## A-900 · 개정 및 지원
 
-현재 버전: Desktop Stable v0.1.91, 도면 발행 2026-12-21
+현재 버전: [Desktop Stable v0.8.0](https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0), 도면 발행 2026-12-22
 
 - [공식 웹사이트](https://hagicode.com/)
 - [제품 개요](https://docs.hagicode.com/ko-KR/product-overview/)

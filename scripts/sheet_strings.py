@@ -33,7 +33,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "Get it"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "Download"],
-            "container": ["Container", "Docker Compose", "Docker only", "Deploy"],
         },
     },
     "zh-CN": {
@@ -55,7 +54,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "前往获取"],
             "desktop": ["桌面版", "Windows · macOS · Linux", "Node.js 24+ · Git", "下载"],
-            "container": ["容器版", "Docker Compose", "只需 Docker", "部署"],
         },
     },
     "zh-Hant": {
@@ -77,7 +75,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "前往取得"],
             "desktop": ["桌面版", "Windows · macOS · Linux", "Node.js 24+ · Git", "下載"],
-            "container": ["容器版", "Docker Compose", "只需 Docker", "部署"],
         },
     },
     "ja-JP": {
@@ -99,7 +96,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "入手する"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "ダウンロード"],
-            "container": ["Container", "Docker Compose", "Docker のみ", "デプロイ"],
         },
     },
     "ko-KR": {
@@ -121,7 +117,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "받기"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "다운로드"],
-            "container": ["Container", "Docker Compose", "Docker만 필요", "배포"],
         },
     },
     "de-DE": {
@@ -143,7 +138,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "Herunterladen"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "Herunterladen"],
-            "container": ["Container", "Docker Compose", "Nur Docker", "Bereitstellen"],
         },
     },
     "fr-FR": {
@@ -165,7 +159,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "Obtenir"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "Télécharger"],
-            "container": ["Container", "Docker Compose", "Docker uniquement", "Déployer"],
         },
     },
     "es-ES": {
@@ -187,7 +180,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "Obtener"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "Descargar"],
-            "container": ["Container", "Docker Compose", "Solo Docker", "Desplegar"],
         },
     },
     "pt-BR": {
@@ -209,7 +201,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "Obter"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "Baixar"],
-            "container": ["Container", "Docker Compose", "Apenas Docker", "Implantar"],
         },
     },
     "ru-RU": {
@@ -231,7 +222,6 @@ S = {
         "install": {
             "store": ["Microsoft Store", "Windows", "Node.js 24+ · Git", "Получить"],
             "desktop": ["Desktop", "Windows · macOS · Linux", "Node.js 24+ · Git", "Скачать"],
-            "container": ["Container", "Docker Compose", "Только Docker", "Развернуть"],
         },
     },
 }

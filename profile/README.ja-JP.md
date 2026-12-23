@@ -27,15 +27,12 @@
 <p>
 <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-store-ja-JP-dark.svg" />  <img src="./assets/install-store-ja-JP-light.svg" alt="Microsoft Store · Windows · Node.js 24+ · Git · 入手する" width="260" /></picture></a>
 <a href="https://hagicode.com/desktop/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-desktop-ja-JP-dark.svg" />  <img src="./assets/install-desktop-ja-JP-light.svg" alt="Desktop · Windows · macOS · Linux · Node.js 24+ · Git · ダウンロード" width="260" /></picture></a>
-<a href="https://hagicode.com/container/"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/install-container-ja-JP-dark.svg" />  <img src="./assets/install-container-ja-JP-light.svg" alt="Container · Docker Compose · Docker のみ · デプロイ" width="260" /></picture></a>
 </p>
 
 <p>
   <a href="https://apps.microsoft.com/detail/9N3PM0N3SVDW">Microsoft Store</a>
   ·
   <a href="https://hagicode.com/desktop/">Desktop</a>
-  ·
-  <a href="https://hagicode.com/container/">Container</a>
 </p>
 
 </div>
@@ -47,8 +44,8 @@
 **3. セッションを送り出す。** タスクごとに[セッション](https://docs.hagicode.com/ja-JP/quick-start/conversation-session/)を作り、いくつも同時に開始できます。Command View で、実行中のものと回答待ちのものが分かります。小さな作業は Agent に直接任せます。[提案セッション](https://docs.hagicode.com/ja-JP/quick-start/proposal-session/)は、大きな変更やリポジトリをまたぐ変更のための任意の確認ステップです。
 
 - **主要な Agent CLI** を 1 つのワークベンチで利用できます。Claude Code、Codex、GitHub Copilot、OpenCode などに対応しています。一覧は[対応範囲](https://docs.hagicode.com/ja-JP/related-software-installation/ai-agent-cli/)をご覧ください。
-- **Windows、macOS、Linux** に対応。デスクトップアプリでも、セルフホストのコンテナでも使えます。
-- **コア機能は無料。** Desktop、Container、Microsoft Store は入手方法の違いで、有料プランが 3 つあるわけではありません。
+- **Windows、macOS、Linux** はデスクトップアプリで使えます。Windows では Microsoft Store からも入手できます。
+- **コア機能は無料。** Desktop と Microsoft Store は入手方法の違いで、有料プランが 2 つあるわけではありません。
 - **並列セッション。** 一つの Agent CLI でも複数の Agent CLI でも、セッションを並べて動かし、質問してきたものにだけ答えます。
 
 ## 図面リスト
@@ -166,7 +163,7 @@ HagiCode が土台にしている、または接続しているツールです�
 
 ## A-900 · 改訂とサポート
 
-現行版：Desktop Stable v0.1.91（図面発行 2026-12-21）
+現行版：[Desktop Stable v0.8.0](https://github.com/HagiCode-org/desktop/releases/tag/v0.8.0)（図面発行 2026-12-22）
 
 - [公式サイト](https://hagicode.com/)
 - [製品概要](https://docs.hagicode.com/ja-JP/product-overview/)
