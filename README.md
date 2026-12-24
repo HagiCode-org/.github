@@ -19,7 +19,7 @@ python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 .venv/bin/python scripts/build-sheets.py --only svg --locale de-DE
 ```
 
-CJK lettering needs Noto Sans CJK installed (found with `fc-match`, or set `NOTO_CJK` to the `.ttc` path). The only workflow, `.gitea/workflows/sync-main.yml`, keeps GitHub's `main` in step with the NAS (fast-forward only).
+CJK lettering needs Noto Sans CJK installed (found with `fc-match`, or set `NOTO_CJK` to the `.ttc` path).
 
 ## License
 
