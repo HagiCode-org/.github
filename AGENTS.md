@@ -8,9 +8,7 @@ Inherits all behavior from `/AGENTS.md` at monorepo root.
 This repository (`.github`) contains GitHub organization-wide configuration and public resources for the HagiCode organization. It manages:
 
 - GitHub organization profile
-- Repository templates
-- Public GitHub resources
-- Community health files
+- The generator script and image assets of that profile
 
 ## Tech Stack
 
